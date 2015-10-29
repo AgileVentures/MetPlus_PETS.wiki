@@ -20,7 +20,7 @@ Once you complete your task, make sure you have the latest changes from `upstrea
 
 ```shell
 $ git fetch upstream
-$ git merge upstream develop
+$ git merge upstream development
 ```
 
 The above commands will merge the latest changes onto your feature branch.
