@@ -56,7 +56,7 @@ The latest commit in the **project repo** can be seen on Github (make sure you s
 Mechanics (all in **local repo**):
 
     git checkout development
-    git log —online
+    git log —oneline
 
 This command will show the commit history in descending (time) order.  
         If the commit history does not include the latest commit in the **project repo**, then do the following:
