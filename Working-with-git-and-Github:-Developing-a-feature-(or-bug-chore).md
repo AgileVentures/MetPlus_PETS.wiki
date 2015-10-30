@@ -58,8 +58,8 @@ Mechanics (all in **local repo**):
     git checkout development
     git log —oneline
 
-This command will show the commit history in descending (time) order.  
-        If the commit history does not include the latest commit in the **project repo**, then do the following:
+The "log" command will show the commit history in descending (time) order.  
+If the commit history does not include the latest commit in the **project repo**, then do the following:
 
     git fetch upstream
     git merge upstream/development
@@ -74,8 +74,8 @@ Mechanics (all in **local repo**):
     git checkout <feature-branch-name>
     git rebase development
 
-    Run all tests (rspec, cucumber) to confirm that any changes brought in by rebasing did not break anything.  
-    If there are errors, fix those and repeat steps 5 and 6.
+Run all tests (rspec, cucumber) to confirm that any changes brought in by rebasing did not break anything.  
+If there are errors, fix those and repeat steps 5 and 6.
 
 ## Step 7: Push feature branch to personal repo
 Reason: We will now push the feature branch code to github so that we can create a Pull Request against the **project repo** (next step).
