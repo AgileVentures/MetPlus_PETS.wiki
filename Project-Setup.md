@@ -39,7 +39,7 @@ $ bundle install
 $ rake db:migrate
 $ bundle exec rake db:setup
 ```
-### Step 5: Run the tests
+### Step 4: Run the tests
 
 ```shell
 $ bundle exec rake spec
@@ -48,7 +48,7 @@ $ bundle exec rake cucumber
 
 Discuss any errors with the team.
 
-### Step 6. Start the server
+### Step 5. Start the server
 
 ```shell
 $ bundle exec rails s
