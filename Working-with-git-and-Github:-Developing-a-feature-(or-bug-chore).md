@@ -82,7 +82,7 @@ Reason: We will now push the feature branch code to github so that we can create
 
 Mechanics (all in **local repo**):
 
-    git checkout <feature-branch-name>  (unless already on this branch)
+    git checkout <feature-branch-name>
     git push origin <feature-branch-name>
 
 ## Step 8: Create Pull Request (PR)
