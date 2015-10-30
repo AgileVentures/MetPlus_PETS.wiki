@@ -94,8 +94,8 @@ Mechanics (all in **personal repo** on Github):
 
     On the next page, the “base fork” and “base” should be **AgileVentures/MetPlus_PETS** and **development**, respectively.
 
-4. Confirm “head fork: is set to username/MetPlus_PETS
-5. Set “compare: “ to your feature branch name (e.g. forgot-password-#78)
+4. Confirm “head fork: is set to **username/MetPlus_PETS**
+5. Set “compare: “ to your feature branch name (e.g. *forgot-password-#78*)
 6. Review the file changes that are shown and confirm that all is OK.
 7. Click “Create Pull Request”
 
