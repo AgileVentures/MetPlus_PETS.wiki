@@ -1,4 +1,4 @@
-This is an overview of developing a feature (or fixing a bug, completing a chore, etc) - for the PetPlus PETS project - focusing on how to effectively use git and Github.   Actual git commands appear in highlighted text.
+This is an overview of developing a feature (or fixing a bug, completing a chore, etc) - for the PetPlus PETS project - focusing on how to effectively use git and Github.
 
 It is assumed that the development environment has been previously setup as follows:
 
@@ -21,9 +21,9 @@ Reason: Your **local repo** *development* branch needs to stay in sync with the 
 
 Mechanics (all in **local repo**):
 
-    1. git checkout development
-    2. git fetch upstream
-    3. git merge upstream/development
+    git checkout development
+    git fetch upstream
+    git merge upstream/development
 
 You should not have merge conflicts in step 3, unless you’ve made changes to your local *development* branch directly (which you should not do).
 
@@ -41,7 +41,7 @@ Mechanics (all in **local repo**):
 
 2. Push the new branch to your **personal repo**:
 
-    git push -u origin forgot-password-#78
+        git push -u origin forgot-password-#78
 
 ## Step 4: Develop the Feature
 Develop the code for your feature (or chore/bug) as usual.  You can make interim commits to your **local repo** if this is a particularly large feature that takes a lot of time.
@@ -55,14 +55,14 @@ The latest commit in the **project repo** can be seen on Github (make sure you s
 
 Mechanics (all in **local repo**):
 
-1. git checkout development
-2. git log —online
+    git checkout development
+    git log —online
 
-    This command will show the commit history in descending (time) order.  
-    If the commit history does not include the latest commit in the **project repo**, then do the following:
+This command will show the commit history in descending (time) order.  
+        If the commit history does not include the latest commit in the **project repo**, then do the following:
 
-3. git fetch upstream
-4. git merge upstream/development
+    git fetch upstream
+    git merge upstream/development
 
 ## Step 6: Rebase development changes into feature branch (if required)
 If you did not have to update the **local repo** *development* branch in the prior step, then skip this step.  Otherwise, you will need to rebase changes from the **local repo** *development* branch into the feature branch.  This means taking changes that are present in the *development* branch - that were added to *development* after you created the feature branch in step 2 - and adding these changes into the feature branch. 
@@ -71,8 +71,8 @@ Reason: This step will add changes to your *development* branch that have alread
 
 Mechanics (all in **local repo**):
 
-1. git checkout <feature-branch-name>
-2. git rebase development
+    git checkout <feature-branch-name>
+    git rebase development
 
     Run all tests (rspec, cucumber) to confirm that any changes brought in by rebasing did not break anything.  
     If there are errors, fix those and repeat steps 5 and 6.
@@ -82,8 +82,8 @@ Reason: We will now push the feature branch code to github so that we can create
 
 Mechanics (all in **local repo**):
 
-1. git checkout <feature-branch-name>  (unless already on this branch)
-2. git push origin <feature-branch-name>
+    git checkout <feature-branch-name>  (unless already on this branch)
+    git push origin <feature-branch-name>
 
 ## Step 8: Create Pull Request (PR)
 Mechanics (all in **personal repo** on Github):
