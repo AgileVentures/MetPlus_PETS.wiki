@@ -5,3 +5,4 @@ Welcome to the MetPlus_PETS wiki!
 3. [Project Workflow](https://github.com/AgileVentures/MetPlus_PETS/wiki/Project-Workflow)
 4. Working with git and Github
   1. [Developing a Feature](https://github.com/AgileVentures/MetPlus_PETS/wiki/Developing-a-feature-(or-bug,-chore))
+  2. [Resolving Pull Request merge conflicts](https://github.com/AgileVentures/MetPlus_PETS/wiki/Resolving-Pull-Request-merge-conflicts)
