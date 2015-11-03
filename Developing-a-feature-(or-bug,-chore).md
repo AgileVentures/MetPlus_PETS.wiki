@@ -97,9 +97,13 @@ Mechanics (all in **personal repo** on Github):
 4. Confirm “head fork: is set to **username/MetPlus_PETS**
 5. Set “compare: “ to your feature branch name (e.g. *forgot-password-#78*)
 6. Review the file changes that are shown and confirm that all is OK.
-7. Click “Create Pull Request”
+7. Set the title of the pull request to "AgileVentures/MetPlus_tracker#nn", where nn is the issue number in Waffle.
+
+This should cause github to automatically move the Waffle issue to the 'Need Review' column, once the PR is merged into the **project repo**.
+
+8. Click “Create Pull Request”
 
 This last step will kick off a CI (continuous integration) process that will configure a test environment, load your changes, run all code tests (rspec, cucumber) and perform other checks configured within the CI tool (this project is using Travis).  If any problems arise you will see those at the end of the CI run and will need to address those before the Pull Request can be merged into the **project repo**.
 
-## Step 9: Update Waffle
-Move the issue to the ‘Need Review’ column
+## Step 9: Confirm Waffle Status
+Move the issue to the ‘Need Review’ column.
