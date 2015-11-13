@@ -99,6 +99,12 @@ Mechanics (all in **personal repo** on Github):
 6. Review the file changes that are shown and confirm that all is OK.
 7. Set the title of the pull request to "AgileVentures/MetPlus_tracker#nn", where "nn" is the issue number in Waffle.
 
+    The available names in order to connect the PR with the issue are:
+
+        Closes AgileVentures#MetPlus_tracker#nn
+        Connects to AgileVentures#MetPlus_tracker#nn
+
+
     This should cause github to automatically move the Waffle issue to the 'Done' column, once the PR is merged into the **project repo**.
 
 8. Click “Create Pull Request”
