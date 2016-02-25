@@ -14,6 +14,8 @@ Once you complete your task, commit your work and push your branch to your own f
 
 ### Prepare and Submit a Pull Request (PR)
 
+An overview of the development process is described below.  Go [here](https://github.com/AgileVentures/MetPlus_PETS/wiki/Developing-a-feature-(or-bug,-chore)) for a more detailed, step-by-step description.
+
 ##### 1. Preparation
 
 Once you complete your task, make sure you have the latest changes from `upstream`. You should do the following from your feature branch.
