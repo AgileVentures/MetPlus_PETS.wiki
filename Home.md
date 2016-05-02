@@ -6,3 +6,5 @@ Welcome to the MetPlus_PETS wiki!
 4. Working with git and Github
   1. [Developing a Feature](https://github.com/AgileVentures/MetPlus_PETS/wiki/Developing-a-feature-(or-bug,-chore))
   2. [Resolving Pull Request merge conflicts](https://github.com/AgileVentures/MetPlus_PETS/wiki/Resolving-Pull-Request-merge-conflicts)
+5. How-to's
+  1. [Add Paginated Collection to a View](https://github.com/AgileVentures/MetPlus_PETS/wiki/Add-Paginated-Collection-to-a-View)
