@@ -57,4 +57,58 @@ Here, the class method *find_by_company* is used to gather the records from the 
 
 The method *job_fields* returns a list of symbols that represent the columns to be shown in the view for a particular type of jobs display.  Here, there is only one type - 'my-company-all' - but other types could be added in order to show different views of the jobs data and/or show different subsets of the jobs data.
 
+### jobs_controller.rb
 
+This defines the 'list' action as:
+
+```
+def list
+    raise 'Unsupported request' if not request.xhr?
+
+    @job_type = params[:job_type] || 'my-company-all'
+
+    @jobs = []
+    @jobs = display_jobs @job_type
+    render partial: 'list_all', :locals => {all_jobs: @jobs, job_type: @job_type}
+end
+```
+This renders the partial that represents the next page of the collection (it is a div, with the ID as specified earlier, that will be used to replace the existing content of the current page).
+
+The var @job_type is specified as a parameter to the *will_paginate* method, which is described below.  Note that this var must have a default value, since the first time the 'list' action will be executed that parameter will not be in the params hash for the action (it will be defined for all subsequent calls to the action).  
+
+Here, the @job_type value should correspond to a job_type value in the concern file (jobs_viewer.rb).
+
+The @jobs var is assigned to the return value of *display_jobs* (defined in the jobs_viewer.rb).
+
+### 4. views/jobs/_list_all.html.haml
+
+As stated above, this renders a table showing the jobs made available for the specific page.  Important aspects of the code are described below.
+
+The table header values are created by:
+```
+%thead
+    %tr
+      - job_fields(job_type).each do |field|
+        - case field
+          - when :title
+            %td.strong Title
+          - when :updated_at
+            %td.strong Last update
+          - when :poster
+            %td.strong Poster
+          - when :num_applicants
+            %td.strong Number of applications
+```
+Note that this uses the field names as defined in jobs_viewer.rb.
+
+At the end of the file, *will_paginate* is called:
+
+```
+= will_paginate all_jobs, param_name: 'jobs_page', 
+                            :params => {:controller => 'jobs', 
+                            :action => 'list', 
+                            :job_type => job_type}
+```
+The assignment of 'param_name' is important. It is assigned to a value that will differentiate this pagination from other pagination sections on the same page.  Note that it is assigned the same value as used in the *display_jobs* method in jobs_viewer.rb (for this particular job_type).
+
+The params hash included as an argument to *will_paginate defines the components of the URL to be used to render requested pages of the collection.  This is the same URL as defined in the div statement in company_people/home.html.haml, with the addition of the :job_type parameter.  This parameter is used by the controller action (jobs#list) to determine what type of jobs display to render (in this example there is only one - but there could be situations where different subsets of the same DB records are displayed in the same view, such as "Job Seekers who do jot have a job developer" and "Job Seekers who do not have a case manager").
