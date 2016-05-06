@@ -75,9 +75,32 @@ channel.bind('jobseeker_applied', function(data) {
       }
     });
 ```
+Note that the first argument to channel.bind must be the value of specific EVT_TYPE in the Event class.
+
 Here, we are determining if the user's "User" ID (added to cookies when user logs in to PETS) is included in the list of notification recipient ID's defined in Event.create.  If a match, we create a popup message to the user.
 
 ### Configure the task handler
+
+To do this, add code to app/models/concerns/task_manager/business_logic/rb.
+
+The comments at the beginning of that file adequately explain the process to be followed.  For this example, the ':job_application' task type was added to these two constants:
+```
+DESCRIPTIONS = {:need_job_developer => 'Job Seeker has no assigned Job Developer',
+                    :need_case_manager  => 'Job Seeker has no assigned Case Manager',
+                    :company_registration => 'Review company registration',
+                    :job_application => 'Review job application'}
+    ASSIGNABLE_LIST = {:need_job_developer => {type: :agency, function: :job_developers},
+                       :need_case_manager => {type: :agency, function: :case_managers},
+                       :company_registration => {type: :agency, function: :agency_admins},
+                       :job_application => {type: :company, function: :all}}
+```
+And this method was added to module ClassMethods:
+```
+def new_review_job_application_task job, company
+        create_task({:company => {company: company, role: :CA}}, :job_application, job)
+      end
+```
+NOTE: the third argument to *create_task* is the 'target' of the task - that is, the object for which action is to be taken. *Note that this object can _only_ be one of three types: Company, Person or Job.*  This is why the job is passed to the method rather than the actual job application.
 
 
 
