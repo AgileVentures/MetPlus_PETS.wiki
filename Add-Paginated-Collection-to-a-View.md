@@ -19,9 +19,9 @@ The code of interest here is:
 .pagination-div{id: "jobs-#{@job_type}",
                 data: {url: list_jobs_path(@job_type)}}
 ```
-This uses the standard class 'pagination-div' to mark this specific div as containing content to paginate.  The pagination JS code automatically find and enable this div for pagination because of this standard class. (you could use a specific ID as well, but that technique involves additional javascript code (you must provide) and is not described in this document).
+This uses the standard class 'pagination-div' to mark this specific div as containing content to paginate.  The pagination JS code automatically finds and enables this div for pagination because of this standard class. (you could use a specific ID as well, but that technique involves additional javascript code (you must provide) and is not described in this document).
 
-The ID here (jobs-<job type>) does not need to be of any specific format or content but, of course, it needs to be unique on the page.
+The ID here (jobs-\<job type\>) does not need to be of any specific format or content but, of course, it needs to be unique on the page.
 
 The custom data attribute ('url') is the path to the action that will be called via XHR and return an updated div, containing the next page of the collection to display.  
 
