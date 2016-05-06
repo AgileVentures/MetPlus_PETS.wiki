@@ -80,7 +80,7 @@ Here, the @job_type value should correspond to a job_type value in the concern f
 
 The @jobs var is assigned to the return value of *display_jobs* (defined in the jobs_viewer.rb).
 
-### 4. views/jobs/_list_all.html.haml
+### views/jobs/_list_all.html.haml
 
 As stated above, this renders a table showing the jobs made available for the specific page.  Important aspects of the code are described below.
 
