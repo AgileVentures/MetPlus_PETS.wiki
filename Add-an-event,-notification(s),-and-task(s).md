@@ -57,7 +57,7 @@ In this case, we need to notify the job seeker's job developer (if exists), case
 
 The Pusher.trigger method accepts three arguments.  The first is specified as 'pusher_control', verbatim.  That is the channel that clients (browser) subscribe to for listening for events.  The second argument is the value (string) of the event that was added to EVT_TYPE.  The third is a hash with values to be sent with the message via the channel (Pusher will convert this to a JSON structure).  Here, we're including information regarding the application, as well as an array of User ID's who are to receive the notification in their browser.
 
-Note that emails are sent asynchronously via DelayedJob, via the call to NotifyEmailJob (see app/jobs/notify_email_job.rb).  DelayedJob will invoke an actual ActionMailer method after a prescribed delay.   Note that in this case we are passing the JobApplication instance to the ActionMailer method.  This allows us to use that object in the email template for specific data values to be included in the notification email.
+Note that emails are sent asynchronously via DelayedJob, via the call to NotifyEmailJob (see app/jobs/notify_email_job.rb).  DelayedJob will invoke an actual ActionMailer method after a prescribed delay.   Note that in this case we are passing the JobApplication instance to the ActionMailer method.  This allows us to use that object in the email template for specific data values to be included in the notification email.  Additional information regarding configuring the email is not included in this document.
 
 Lastly, we call Task create function (see below).
 
