@@ -111,6 +111,10 @@ At the end of the file, *will_paginate* is called:
 ```
 The assignment of 'param_name' gives a non-default name to the parameter used to determine which page to render next. It is assigned to a value that will differentiate this pagination from other pagination sections on the same page.  
 
-:param_name must be unique across all other pagination sections in the view.  Note that it is assigned the same value as used in the *display_jobs* method in jobs_viewer.rb (for this particular job_type).
+:param_name must be unique across all other pagination sections in the view.  Note that it is assigned the same value as used in the *display_jobs* method in jobs_viewer.rb (for this particular job_type).  (this is in the line:
+```
+return Job.paginate(:page => params[:jobs_page], :per_page => per_page).find_by_company(pets_user.company)
+```
+)
 
 The params hash included as an argument to *will_paginate* defines the components of the URL to be used to render requested pages of the collection.  This is the same URL as defined in the div statement in company_people/home.html.haml, with the addition of the :job_type parameter.  This parameter is used by the controller action (jobs#list) to determine what type of jobs display to render (in this example there is only one - but there could be situations where different subsets of the same DB records are displayed in the same view, such as "Job Seekers who do not have a job developer" and "Job Seekers who do not have a case manager").
