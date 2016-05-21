@@ -1,6 +1,6 @@
 The PETS pagination system is a modular and reusable library to adding AJAX-driven pagination to any view of a collection.  It uses the will_paginate gem, and it provides an improved user experience by using javascript to change the page div on the view as the user navigates from page to page (without the javascript mechanism, each pagination update would cause a complete page reload).
 
-This description of how to incorporate this functionality to use the example of "all company jobs" view on the company person home page.  The primary files involved in this are:
+This description of how to incorporate this functionality uses the example of "all company jobs" view on the company person home page.  The primary files involved in this are:
 
 1. app/assets/javascripts/pagination.js - you should be aware that this is where the "heavy lifting" occurs, but should not have to analyze or understand the code in detail.
 2. app/views/company_people/home.html.haml - the view for the 'home' action of company_people_controller.rb
