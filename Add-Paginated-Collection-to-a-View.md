@@ -72,7 +72,7 @@ def list
     render partial: 'list_all', :locals => {all_jobs: @jobs, job_type: @job_type}
 end
 ```
-This renders the partial that represents the next page of the collection (it is a div, with the ID as specified earlier, that will be used to replace the existing content of the current page).
+This renders the partial that represents the next page of the collection (it is a div, with the ID as specified earlier, that will be used to replace the existing content of the current will_paginate page).
 
 The var @job_type is specified as a parameter to the *will_paginate* method, which is described below.  Note that this var must have a default value, since the first time the 'list' action will be executed that parameter will not be in the params hash for the action (it will be defined for all subsequent calls to the action).  
 
