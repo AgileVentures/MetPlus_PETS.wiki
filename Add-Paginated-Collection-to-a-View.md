@@ -91,15 +91,37 @@ The table header values are created by:
       - job_fields(job_type).each do |field|
         - case field
           - when :title
-            %td.strong Title
+            %th.strong Title
           - when :updated_at
-            %td.strong Last update
+            %th.strong Last update
           - when :poster
-            %td.strong Poster
+            %th.strong Poster
           - when :num_applicants
-            %td.strong Number of applications
+            %th.strong Number of applications
 ```
 Note that this uses the field names as defined in jobs_viewer.rb.
+
+The table data rows are created by:
+```
+%tbody
+    - all_jobs.each do |job|
+      %tr
+      - job_fields(job_type).each do |field|
+        - case field
+          - when :title
+            %td.col-md-4
+              = link_to(job.title, job_path(job))
+          - when :updated_at
+            %td.col-md-2
+              = job.updated_at.strftime('%F')
+          - when :poster
+            %td.col-md-3
+              = link_to(job.company_person.full_name, company_person_path(job.company_person))
+          - when :num_applicants
+            %td.col-md-2
+              = job.number_applicants
+```
+Note that this also uses the field names as defined in jobs_viewer.rb.
 
 At the end of the file, *will_paginate* is called:
 
