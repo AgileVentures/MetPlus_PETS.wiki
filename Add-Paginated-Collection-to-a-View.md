@@ -29,7 +29,7 @@ Note that this path must be the same path specified in the call to *will_paginat
 
 ### app/controllers/concerns/jobs_viewer.rb
 
-This defines a "concern" for jobs display.  This is the complete code at the time of this writing:
+This defines a "concern" for jobs display.  The code shown here is slightly different from the code in production at the time of this writing:
 
 ```
 module JobsViewer
@@ -49,6 +49,13 @@ module JobsViewer
   def job_fields job_type
     FIELDS_IN_JOB_TYPE[job_type.to_sym] || []
   end
+
+  # make helper methods visible to views
+  def self.included m
+    return unless m < ActionController::Base
+    # make helper methods visible to views
+    m.helper_method :application_fields # , :any_other_helper_methods
+  end
 end
 ```
 The method *display_jobs* is used by the jobs controller to gather a collection of jobs to appear on the view (the *paginate* method - part of the will_paginate gem - will determine which set of jobs will be included in the next page to be displayed.  
@@ -59,7 +66,13 @@ The method *job_fields* returns a list of symbols that represent the columns to 
 
 ### jobs_controller.rb
 
-This defines the 'list' action as:
+At the top of this file, the 'concern' module above is included:
+
+```
+include JobsViewer
+```
+
+The controller includes the 'list' action as:
 
 ```
 def list
