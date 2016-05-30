@@ -54,7 +54,7 @@ module JobsViewer
   def self.included m
     return unless m < ActionController::Base
     # make helper methods visible to views
-    m.helper_method :application_fields # , :any_other_helper_methods
+    m.helper_method :application_fields
   end
 end
 ```
