@@ -31,7 +31,7 @@ $ git remote add upstream https://github.com/AgileVentures/MetPlus_PETS.git
 ### Step 2: Install Project dependencies
 
 ```shell
-$ bundle install
+$ bundle install --without production
 ```
 
 ### Step 3: Update the database
