@@ -20,4 +20,5 @@ The agency admin will invite other agency people to join PETS via an invitation 
 | 2 | In the main menu at top of page, select "Admin", and then "Agency and Partner Companies" |
 | 3 | Scroll down to the "Agency Personnel" section and click the "Invite Person" button |
 | 4 | Enter the required three fields (note the discussion of email address above) and send the invitation |
-| 5 | 
+| 5 | Once that completes, you should be on page with text at the top "Edit Agency Person: \<name of invited person\> |
+| 6 | In your email account, you should see the invite email with subject 'Invitation instructions', and including a link to 'Accept invitation' |
