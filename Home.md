@@ -4,9 +4,10 @@ Welcome to the MetPlus_PETS wiki!
 2. [Project Setup](https://github.com/AgileVentures/MetPlus_PETS/wiki/Project-Setup)
 3. [Project Workflow](https://github.com/AgileVentures/MetPlus_PETS/wiki/Project-Workflow)
 4. [Onboarding new team members](https://github.com/AgileVentures/MetPlus_PETS/wiki/Onboarding-new-team-members)
-5. Working with git and Github
+5. [PETS Demos](https://github.com/AgileVentures/MetPlus_PETS/wiki/PETS-Demos)
+6. Working with git and Github
   1. [Developing a Feature](https://github.com/AgileVentures/MetPlus_PETS/wiki/Developing-a-feature-(or-bug,-chore))
   2. [Resolving Pull Request merge conflicts](https://github.com/AgileVentures/MetPlus_PETS/wiki/Resolving-Pull-Request-merge-conflicts)
-6. How-to's
+7. How-to's
   1. [Add Paginated Collection to a View](https://github.com/AgileVentures/MetPlus_PETS/wiki/Add-Paginated-Collection-to-a-View)
   2. [Add an event, notification(s), and associated task(s)](https://github.com/AgileVentures/MetPlus_PETS/wiki/Add-an-event,-notification(s),-and-task(s))
