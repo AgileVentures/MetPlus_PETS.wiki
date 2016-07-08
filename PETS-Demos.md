@@ -6,14 +6,18 @@ General items to be aware of:
 2. The demos assume that the DB has been seeded with data from db/seeds.rb.  That seed file creates baseline data records and also a default agency admin account (used for some of the demos).
 3. The seeded data includes a number of accounts that can be used to login to the system with various roles.  These credentials are listed [here](https://github.com/AgileVentures/MetPlus_PETS/wiki/Onboarding-new-team-members#seeded-login-accounts).
 4. That demos below that involve creating new user accounts (for example, registering as a Job Seeker) require a unique email address to be specified.  That be an email address accessible to you, so you can view emails sent by the system. The problem is that most people don't have a lot of email addresses available to them.  However, if you have a Gmail address you can use that same address multiple times such that the system will see unique emails.  Gmail allows you to [add unique identifieys](https://gmail.googleblog.com/2008/03/2-hidden-ways-to-get-more-from-your.html) to your gmail address. The Gmail server ignores those and thus your email will still be delivered.
+5. Unless there is good reason not to, please run these demos only in your own development environment (that is, not on a shared environment like Heroku).
 
     For example, assume your email address is 'mymail@gmail.com'.  When you create a Job Seeker account, you could specify an email address of mymail+js@gmail.com'.  Then, if you create a Job Developer account, you could specify an email address of 'mymail+jd@gmail.com', and so on.  PETS will see those as unique email addresses (which, of course, they are).  When PETS send email to such an address, the email will be delivered to your Gmail address.
 
 ### Invite Job Developer to join PETS
 
-The agency admin will invite other agency people to join PETS via an invitation process.  Once the invitation (email) is sent to the agency person the agency admin will set up the roles of the invited person (e.g. Job Developer).  The invited agency person clicks on a link in the invite email, is routed to PETS, and then to creates an account password to complete the process.
+The agency admin will invite other agency people to join PETS via an invitation process.  Once the invitation (email) is sent to the agency person the agency admin will set up the attributes for the account of the invited person (e.g. Job Developer).  The invited agency person clicks on a link in the invite email, is routed to PETS, and then creates an account password to complete the process.
 
 | Step | Description |
 | --- | --- |
-| 1 | Step one. |
-| 2 | Step two. |
+| 1 | Login as agency admin. |
+| 2 | In the main menu at top of page, select "Admin", and then "Agency and Partner Companies" |
+| 3 | Scroll down to the "Agency Personnel" section and click the "Invite Person" button |
+| 4 | Enter the required three fields (note the discussion of email address above) and send the invitation |
+| 5 | 
