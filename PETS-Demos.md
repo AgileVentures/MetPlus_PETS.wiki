@@ -32,15 +32,17 @@ The agency admin will invite other agency people to join PETS via an invitation 
 A job seeker can create an account in PETS directly (that is, without an invitation). When the account is created, this represents a business event which results in 1) all agency Job Developers (and Case Managers) receive a popup notification in their browser, 2) all agency Job Developers (and Case Managers) receive an email notification, and 3) each agency admin are assigned a task to have a job developer assigned to the job seeker, and a similar task for case manager assignment.
 
 **Pre-requisites**
-1. Demo #1
+
+1. Demo #1 completed
 2. You are not logged in to PETS
 
 | Step | Description |
 | --- | --- |
-| 1 | Go to the MET|PLUS welcome (root) page |
-| 2 | Click the 'register as a job seeker' link |
-| 3 | Enter information in the form fields (don't bother to upload a résumé, however) and click "Create job seeker". (note the discussion of email address above). |
-| 4 | You should be back at the welcome page, and see "A message with a confirmation and link has been sent to your email address. Please follow the link to activate your account." |
-| 5 | You should have received an email (with approximately a 10 second delay) with subject "Confirmation instructions", and containing a link "Confirm my account" |
-| 6 | Click the link in the email, and you will be directed to a login screen for PETS. |
-| 7 | Login with the job seeker credentials.  You will be routed to the "Job Seeker Home Page", showing your information, any applications you made (there will be none at this time, of course), and jobs information. |
+| 1 | In a non-default browser, login as the Job Developer (created in demo #1) |
+| 2 | In your default browser, go to the MET|PLUS welcome (root) page |
+| 3 | Click the 'register as a job seeker' link |
+| 4 | Enter information in the form fields (don't bother to upload a résumé, however) and click "Create job seeker". (note the discussion of email address above). |
+| 5 | You should be back at the welcome page, and see "A message with a confirmation and link has been sent to your email address. Please follow the link to activate your account." |
+| 6 | You should have received an email (with approximately a 10 second delay) with subject "Confirmation instructions", and containing a link "Confirm my account" |
+| 7 | Click the link in the email, and you will be directed to a login screen for PETS. |
+| 8 | Login with the job seeker credentials.  You will be routed to the "Job Seeker Home Page", showing your information, any applications you made (there will be none at this time, of course), and jobs information. |
