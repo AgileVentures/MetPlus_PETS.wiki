@@ -9,6 +9,6 @@ General items to be aware of:
 
     For example, assume your email address is 'mymail@gmail.com'.  When you create a Job Seeker account, you could specify an email address of mymail+js@gmail.com'.  Then, if you create a Job Developer account, you could specify an email address of 'mymail+jd@gmail.com', and so on.  PETS will see those as unique email addresses (which, of course, they are).  When PETS send email to such an address, the email will be delivered to your Gmail address.
 
-| Demo# | Description | Steps |
+| # | Description | Steps |
 | --- | --- | --- |
-| 1 | **Invite Job Developer to join PETS** - The agency admin will invite other agency people to join PETS via an invitation process.  Once the invitation (email) is sent to the agency person the agency admin will set up the roles of the invited person (e.g. Job Developer).  The invited agency person clicks on a link in the invite email, is routed to PETS, and then to creates an account password to complete the process. 
+| 1 | **Invite Job Developer to join PETS** - The agency admin will invite other agency people to join PETS via an invitation process.  Once the invitation (email) is sent to the agency person the agency admin will set up the roles of the invited person (e.g. Job Developer).  The invited agency person clicks on a link in the invite email, is routed to PETS, and then to creates an account password to complete the process. | 1. Step one. 2. Step two. |
