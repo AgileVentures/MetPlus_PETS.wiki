@@ -20,7 +20,7 @@ The agency admin will invite other agency people to join PETS via an invitation 
 | 2 | In the main menu at top of page, select "Admin", and then "Agency and Partner Companies". |
 | 3 | Scroll down to the "Agency Personnel" section and click the "Invite Person" button. |
 | 4 | Enter the required three fields (note the discussion of email address above) and send the invitation. |
-| 5 | Once that completes, you should be on page with text at the top "Edit Agency Person: \<name of invited person\>".  This allows you to set up the account for the invited person.  Go ahead and select an agency Branch, select the role "Job Developer", select one or more job seekers to be assigned to the invited person under "Job Seekers for Job Developer role:", select one or more "Job Specialties", and click the "Update" button.  You should then see "Agency Person was update successfully." |
+| 5 | Once that completes, you should be on page with text at the top "Edit Agency Person: \<name of invited person\>".  This allows you to set up the account for the invited person.  Go ahead and select an agency Branch, select the role "Job Developer", select one or more job seekers to be assigned to the invited person under "Job Seekers for Job Developer role:", select one or more "Job Specialties", and click the "Update" button.  You should then see "Agency Person was updated successfully." |
 | 6 | Logout of PETS |
 | 7 | In your email account, you should see the invite email with subject 'Invitation instructions', and including a link to 'Accept invitation'. Click that link. |
 | 8 | You will be directed to a PETS page which asks you to enter (and confirm) an account password.  Do so. |
