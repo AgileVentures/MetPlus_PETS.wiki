@@ -36,8 +36,8 @@ $ bundle install
 
 ### Step 3: Update the database
 ``` shell
-$ rake db:migrate
-$ bundle exec rake db:setup
+$ bundle exec rake db:migrate
+$ bundle exec rake db:seed
 ```
 ### Step 4: Run the tests
 
