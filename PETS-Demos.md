@@ -1,4 +1,4 @@
-Demo scenarios for demonstrating PETS features are defined here.  These can be used as demos for many purposes, such as training and end-user or orienting a new development team member.
+Demo scenarios for demonstrating PETS features are defined here.  These can be used as demos for many purposes, such as training an end-user or orienting a new development team member.
 
 General items to be aware of:
 
