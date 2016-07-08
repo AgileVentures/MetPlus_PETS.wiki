@@ -24,4 +24,4 @@ The agency admin will invite other agency people to join PETS via an invitation 
 | 6 | Logout of PETS |
 | 7 | In your email account, you should see the invite email with subject 'Invitation instructions', and including a link to 'Accept invitation'. Click that link. |
 | 8 | You will be directed to a PETS page which asks you to enter (and confirm) an account password.  Do so. |
-| 9 | You will then be logged in a routed to the "Agency Person Home Page".  You should see the job seekers that you had assigned to this person on that page.  You should also see a list of job seekers who have not been assigned a Job Developer. |
+| 9 | You will then be logged in and routed to the "Agency Person Home Page".  You should see the job seekers that you had assigned to this person on that page.  You should also see a list of job seekers who have not been assigned a Job Developer. |
