@@ -9,7 +9,9 @@ General items to be aware of:
 
     For example, assume your email address is 'mymail@gmail.com'.  When you create a Job Seeker account, you could specify an email address of mymail+js@gmail.com'.  Then, if you create a Job Developer account, you could specify an email address of 'mymail+jd@gmail.com', and so on.  PETS will see those as unique email addresses (which, of course, they are).  When PETS send email to such an address, the email will be delivered to your Gmail address.
 
-5. Unless there is good reason not to, please run these demos only in your own development environment (that is, not on a shared environment like Heroku).
+5. In some of the demos, you will want to be accessing PETS in two browsers at the same time.  This is because certain events cause popup notifications to occur in a browser which is being used by a PETS user, if certain conditions are met.  
+
+6. Unless there is good reason not to, please run these demos only in your own development environment (that is, not on a shared environment like Heroku).
 
 ### Demo #1: Invite Job Developer to join PETS
 
