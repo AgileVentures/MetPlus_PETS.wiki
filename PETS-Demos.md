@@ -9,7 +9,9 @@ General items to be aware of:
 
     For example, assume your email address is 'mymail@gmail.com'.  When you create a Job Seeker account, you could specify an email address of mymail+js@gmail.com'.  Then, if you create a Job Developer account, you could specify an email address of 'mymail+jd@gmail.com', and so on.  PETS will see those as unique email addresses (which, of course, they are).  When PETS send email to such an address, the email will be delivered to your Gmail address.
 
-5. In some of the demos, you will want to be accessing PETS in two browsers at the same time.  This is because certain events cause popup notifications to occur in a browser which is being used by a PETS user, if certain conditions are met.  
+5. In some of the demos, you will want to be accessing PETS in two browsers at the same time.  This is because certain events cause popup notifications to occur in the browser where a PETS user is logged in, if certain conditions are met.  For instance, when a job seeker creates an account in PETS, all agency job developers and case managers receive a popup notification that this has occurred.  So, to demo that, a Job Developer should be logged into one browser and the Job Seeker should use another browser.  The browsers need to be different (e.g. Firefox versus Chrome) because PETS uses cookies that are shared across windows of the same browser.
+
+    In the demo descriptions below, the terms **default browser** and **non-default browser** will be used to differentiate between the two.  (the **default browser** is the browser that opens a link that you click on in email).
 
 6. Unless there is good reason not to, please run these demos only in your own development environment (that is, not on a shared environment like Heroku).
 
