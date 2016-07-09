@@ -11,9 +11,15 @@ General items to be aware of:
 
 5. In some of the demos, you will want to be accessing PETS in two browsers at the same time.  This is because certain events cause popup notifications to occur in the browser where a PETS user is logged in, if certain conditions are met.  For instance, when a job seeker creates an account in PETS, all agency job developers and case managers receive a popup notification that this has occurred.  So, to demo that, a Job Developer should be logged into one browser and the Job Seeker should use another browser.  The browsers need to be different (e.g. Firefox versus Chrome) because PETS uses cookies that are shared across windows of the same browser.
 
-    In the demo descriptions below, the terms **default browser** and **non-default browser** will be used to differentiate between the two.  (the **default browser** is the browser that opens a link that you click on in email).
+    In the demo descriptions below, the terms **default browser** and **non-default browser** will be used to differentiate between the two.  (the **default browser** is the browser that opens a link that you click on in email).  If the demo description does not refer to two such browsers, then you only use one browser for that demo.
 
-6. Unless there is good reason not to, please run these demos only in your own development environment (that is, not on a shared environment like Heroku).
+6. If you run these demos in your local environment, in addition to the rails server you will also need to run a process that handles delayed emails (sending emails is delayed by approximately 10 seconds in order not to have the PETS user wait during email processing).  In a separate console window, run:
+   ```
+bundle exec rake jobs:work
+```
+If you are using a "cloud" environment (e.g. Heroku) you will not have to do this.
+
+
 
 ### Demo #1: Invite Job Developer to join PETS
 
@@ -42,11 +48,13 @@ A job seeker can create an account in PETS directly (that is, without an invitat
 
 | Step | Description |
 | --- | --- |
-| 1 | In a non-default browser, login as the Job Developer (created in demo #1) |
-| 2 | In your default browser, go to the MET|PLUS welcome (root) page |
+| 1 | In **non-default browser**, login as the Job Developer (created in demo #1) |
+| 2 | In **default browser**, go to the MET\|PLUS welcome (root) page |
 | 3 | Click the 'register as a job seeker' link |
 | 4 | Enter information in the form fields (don't bother to upload a résumé, however) and click "Create job seeker". (note the discussion of email address above). |
 | 5 | You should be back at the welcome page, and see "A message with a confirmation and link has been sent to your email address. Please follow the link to activate your account." |
 | 6 | You should have received an email (with approximately a 10 second delay) with subject "Confirmation instructions", and containing a link "Confirm my account" |
 | 7 | Click the link in the email, and you will be directed to a login screen for PETS. |
-| 8 | Login with the job seeker credentials.  You will be routed to the "Job Seeker Home Page", showing your information, any applications you made (there will be none at this time, of course), and jobs information. |
+| 8 | In the **non-default browser** (job developer), you will see a popup notification that says "Job Seeker: \<name\> has joined PETS.".   The job seeker's name in the message is a link to view the job seeker's information.
+| 9 | Back in **default browser**, Login with the job seeker credentials.  You will be routed to the "Job Seeker Home Page", showing your information, any applications you made (there will be none at this time, of course), and jobs information. |
+| 10 | The Job Developer (JD) will receive an email with subject "Job seeker registered", notifying the JD that the Job Seeker has created an account in PETS. |
