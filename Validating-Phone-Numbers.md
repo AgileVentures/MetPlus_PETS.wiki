@@ -59,4 +59,4 @@ All of these numbers are valid except for the ones where a period is used to sep
 
 **Fax Numbers**
 
-With the changes above, we will need to add a separate fax number validator.
+With the changes above, we will need to add a separate fax number validator.  The current phone validation logic (without changes described above) should suffice for that, with the enhancement of fixing the unmatched parentheses issue.
