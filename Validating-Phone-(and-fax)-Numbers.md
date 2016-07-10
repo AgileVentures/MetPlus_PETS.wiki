@@ -1,6 +1,6 @@
 Phone numbers are used for a number of models in PETS, including for all people types (AgencyPerson, CompanyPerson, JobSeeker) as well as for Agency and Company.  The latter two models also have a 'fax' field, which is validated as a phone number.  (note that the phone number for the People classes is part of, and validated by, the User model).
 
-For this discussion, it should be noted that we are validating phone numbers as a convenience to the user, and are trying to detect incorrect numbers from being entered.   At this time, we are not actually validating the number via an external API.  Nor are we intending to use the number in an auto-dialer scheme.  
+For this discussion, it should be noted that we are validating phone numbers as a convenience to the user, and are trying to detect incorrect numbers from being entered.   At this time, we are not actually validating the that the number is a working phone number via an external API.  Nor are we intending to use the number in an auto-dialer scheme.  Also, we are not accommodating international numbers nor country codes.
 
 Currently (July 10, 2016) our phone number validator is too restrictive.  We need to revise it to make sure that all of our design intent for the phone field is accommodated.  In particular, these criteria should be addressed:
 
