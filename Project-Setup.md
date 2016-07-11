@@ -3,7 +3,8 @@
 ### Project Requirements
 - [GitHub Account](https://github.com)
 - Git
-- Ruby v2.2.0
+- Ruby v2.2.2
+- Rails 4.2.3
 
 ### Step 1: Fork the repository
 
@@ -34,12 +35,20 @@ $ git remote add upstream https://github.com/AgileVentures/MetPlus_PETS.git
 $ bundle install --without production
 ```
 
-### Step 3: Update the database
+### Step 3: Get "super secret" data
+
+Sensitive or secret information (e.g. email server credentials) are maintained in this file:
+```
+config/application.yml
+```
+That file will not be present in the environment because it is not maintained in git and thus is not pulled down from github.  Contact one of the project members to get the contents of that file (for example via private message in Slack).
+
+### Step 4: Update the database
 ``` shell
 $ bundle exec rake db:migrate
 $ bundle exec rake db:seed
 ```
-### Step 4: Run the tests
+### Step 5: Run the tests
 
 ```shell
 $ bundle exec rake spec
