@@ -58,3 +58,9 @@ A job seeker can create an account in PETS directly (that is, without an invitat
 | 8 | In the **non-default browser** (job developer), you will see a popup notification that says "Job Seeker: \<name\> has joined PETS.".   The job seeker's name in the message is a link to view the job seeker's information.
 | 9 | Back in **default browser**, Login with the job seeker credentials.  You will be routed to the "Job Seeker Home Page", showing your information, any applications you made (there will be none at this time, of course), and jobs information. |
 | 10 | The Job Developer (JD) will receive an email with subject "Job seeker registered", notifying the JD that the Job Seeker has created an account in PETS. |
+
+### Demo #3: Job Developer assigns self to Job Seeker
+
+### Demo #4: Agency Admin
+
+### Demo #5: Search Jobs
