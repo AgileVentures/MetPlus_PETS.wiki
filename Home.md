@@ -11,3 +11,5 @@ Welcome to the MetPlus_PETS wiki!
 7. How-to's
   1. [Add Paginated Collection to a View](https://github.com/AgileVentures/MetPlus_PETS/wiki/Add-Paginated-Collection-to-a-View)
   2. [Add an event, notification(s), and associated task(s)](https://github.com/AgileVentures/MetPlus_PETS/wiki/Add-an-event,-notification(s),-and-task(s))
+8. Design Considerations
+  1. https://github.com/AgileVentures/MetPlus_PETS/wiki/Validating-Phone-(and-fax)-Numbers
