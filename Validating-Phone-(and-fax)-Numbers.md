@@ -4,7 +4,7 @@ For this discussion, it should be noted that we are validating phone numbers as 
 
 Currently (July 10, 2016) our phone number validator is too restrictive.  We need to revise it to make sure that all of our design intent for the phone field is accommodated.  In particular, these criteria should be addressed:
 
-1. **The use of an optional leading '1-' or '+1' to indicate a long distance number**. Some people find it useful to add this to a phone number as a reminder that the number is long-distance. This also allows for Canadian numbers to be stored (Canadian numbers can be called from the US by first entering '1' and then the phone number (which is in the same format as US numbers)).  Thus, this would be a valid phone number: ```1-555-123-4567```.
+1. **The use of an optional leading '1-' to indicate a long distance number**. Some people find it useful to add this to a phone number as a reminder that the number is long-distance. This also allows for Canadian numbers to be stored (Canadian numbers can be called from the US by first entering '1' and then the phone number (which is in the same format as US numbers)).  Thus, this would be a valid phone number: ```1-555-123-4567```.
 
 2. **Adding an office extension**.  We can limit this to a pattern that starts with an 'x', followed immediately (no spaces) by one or more digits.  This then is a valid phone number: ```(555)-222-3434 x1234```.  This would *not* be a valid number: ```(555)-222-3434 x 1234```, nor would this: ```(555)-222-3434 x1 2 3 4```.
 
