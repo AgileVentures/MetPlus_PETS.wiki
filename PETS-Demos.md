@@ -43,7 +43,7 @@ A job seeker can create an account in PETS directly (that is, without an invitat
 
 **Prerequisites**
 
-1. Demo #1 completed
+1. Job Developer created (Demo #1)
 2. You are not logged in to PETS
 
 | Step | Description |
@@ -65,8 +65,8 @@ A job developer can assign himself to a job seeker who does not already have an 
 
 **Prerequisites**
 
-1. Demo #1 completed
-2. Demo #2 completed
+1. Job Developer created (Demo #1)
+2. Job Seeker created (Demo #2)
 
 | Step | Description |
 | --- | --- |
