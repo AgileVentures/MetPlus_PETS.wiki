@@ -70,8 +70,8 @@ A job developer can assign himself to a job seeker who does not already have an 
 
 | Step | Description |
 | --- | --- |
-| 1 | In **non-default browser**, login as the Job Seeker (created in demo #2) |
-| 2 | In **default browser**, login as the Job Developer (created in demo #2) |
+| 1 | In **non-default browser**, login as the Job Seeker |
+| 2 | In **default browser**, login as the Job Developer |
 | 3 | You will be on the Job Developer Home page. In the table "Job Seekers without a Job Developer", click on the name of the Job Seeker (created in Demo #2 - you may have to scroll through the table to find that). |
 | 4 | In the job seeker information, you will see that the job seeker does not have a job developer assigned to him.  Click the "Assign Myself" button. |
 | 5 | The Job Developer assignment on the page will now be updated. |
@@ -80,6 +80,23 @@ A job developer can assign himself to a job seeker who does not already have an 
 
 
 ### Demo #4: Agency Admin
+
+This demo will exercise a few of the features available to an agency admin.
+
+**Prerequisites**
+
+1. Job Developer created (Demo #1)
+2. Job Seeker created (Demo #2)
+
+| Step | Description |
+| --- | --- |
+| 1 | In **non-default browser**, login as the Job Developer |
+| 2 | In **default browser**, login as the Agency Admin |
+| 3 | You will be in the Agency Person Home Page.  In the main menu click on "Admin" and then "Agency and Partner Companies" |
+| 4 | This is one of two admin screens.  Scroll down to "Agency Personnel" and click on the name of the Job Developer added in demo #1 |
+| 5 | In this screen, click the "Edit Person" button |
+
+
 
 ### Demo #5: Company Registration
 
