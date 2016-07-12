@@ -47,12 +47,11 @@ This is an outline of useful material to review with a new team member.
   * MVP features:  http://www.agileventures.org/projects/metplus/documents/mvp-planning
     * See linked google sheet for status
 
-## Demo
-  * Company registration
-  * Other ....
+## Demos
+  * https://github.com/AgileVentures/MetPlus_PETS/wiki/PETS-Demos
 
 ## Standing up the dev environment
-  * https://github.com/AgileVentures/MetPlus_PETS/wiki
+  * https://github.com/AgileVentures/MetPlus_PETS/wiki/Project-Setup
 
 ## Team process
   * Scrum meeting every weekday, 5:15 PM EST
@@ -75,4 +74,3 @@ This is an outline of useful material to review with a new team member.
 | Company Admin (Widgets Inc.) | hr@widgets.com | qwerty123
 | Company Contact (Widgets Inc.) | finance@widgets.com | qwerty123
 | Job Seeker | tom@gmail.com | qwerty123
-
