@@ -63,4 +63,10 @@ A job seeker can create an account in PETS directly (that is, without an invitat
 
 ### Demo #4: Agency Admin
 
-### Demo #5: Search Jobs
+### Demo #5: Company Registration
+
+### Demo #6: Create Job
+
+### Demo #7: Search Jobs
+
+### Demo #7: Apply to Job
