@@ -41,7 +41,7 @@ The agency admin will invite other agency people to join PETS via an invitation 
 
 A job seeker can create an account in PETS directly (that is, without an invitation). When the account is created, this represents a business event which results in 1) all agency Job Developers (and Case Managers) receive a popup notification in their browser, 2) all agency Job Developers (and Case Managers) receive an email notification, and 3) each agency admin are assigned a task to have a job developer assigned to the job seeker, and a similar task for case manager assignment.
 
-**Pre-requisites**
+**Prerequisites**
 
 1. Demo #1 completed
 2. You are not logged in to PETS
@@ -60,6 +60,24 @@ A job seeker can create an account in PETS directly (that is, without an invitat
 | 10 | The Job Developer (JD) will receive an email with subject "Job seeker registered", notifying the JD that the Job Seeker has created an account in PETS. |
 
 ### Demo #3: Job Developer assigns self to Job Seeker
+
+A job developer can assign himself to a job seeker who does not already have an assigned job developer.
+
+**Prerequisites**
+
+1. Demo #1 completed
+2. Demo #2 completed
+
+| Step | Description |
+| --- | --- |
+| 1 | In **non-default browser**, login as the Job Seeker (created in demo #2) |
+| 2 | In **default browser**, login as the Job Developer (created in demo #2) |
+| 3 | You will be on the Job Developer Home page. In the table "Job Seekers without a Job Developer", click on the name of the Job Seeker (created in Demo #2 - you may have to scroll through the table to find that). |
+| 4 | In the job seeker information, you will see that the job seeker does not have a job developer assigned to him.  Click the "Assign Myself" button. |
+| 5 | The Job Developer assignment on the page will now be updated. |
+| 6 | In the **non-default browser**, there will be a popup window indicating the job developer assignment to the job seeker.  The job seeker will also receive a notification email. |
+
+
 
 ### Demo #4: Agency Admin
 
