@@ -2,7 +2,7 @@ Phone numbers are used for a number of models in PETS, including for all people 
 
 For this discussion, it should be noted that we are validating phone numbers as a convenience to the user, and are trying to detect incorrect numbers from being entered.   At this time, we are not actually validating the that the number is a working phone number via an external API.  Nor are we intending to use the number in an auto-dialer scheme.  Also, we are not accommodating international numbers nor country codes.
 
-Currently (July 10, 2016) our phone number validator is too restrictive.  We need to revise it to make sure that all of our design intent for the phone field is accommodated.  In particular, these criteria should be addressed:
+Currently (July 10, 2016) our phone (and fax) number validator is too restrictive.  We need to revise it to make sure that all of our design intent for the phone field is accommodated.  In particular, these criteria should be addressed:
 
 1. **The use of an optional leading '1-' to indicate a long distance number**. Some people find it useful to add this to a phone number as a reminder that the number is long-distance. This also allows for Canadian numbers to be stored (Canadian numbers can be called from the US by first entering '1' and then the phone number (which is in the same format as US numbers)).  Thus, this would be a valid phone number: ```1-555-123-4567```.
 
@@ -55,8 +55,3 @@ All of these numbers are valid except for the ones where a period is used to sep
 (140)-761-4830
 1-(140) 761-4830
 ```
-
-
-**Fax Numbers**
-
-With the changes above, we will need to add a separate fax number validator.  The current phone validation logic (without changes described above) should suffice for that, with the enhancement of fixing the unmatched parentheses issue.
