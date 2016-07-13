@@ -104,4 +104,4 @@ This demo will exercise a few of the features available to an agency admin.
 
 ### Demo #7: Search Jobs
 
-### Demo #7: Apply to Job
+### Demo #8: Apply to Job
