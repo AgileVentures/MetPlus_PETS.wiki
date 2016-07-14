@@ -95,6 +95,11 @@ This demo will exercise a few of the features available to an agency admin.
 | 3 | You will be in the Agency Person Home Page.  In the main menu click on "Admin" and then "Agency and Partner Companies" |
 | 4 | This is one of two admin screens.  Scroll down to "Agency Personnel" and click on the name of the Job Developer added in demo #1 |
 | 5 | In this screen, click the "Edit Person" button |
+| 6 | In the "Edit Agency Person" screen, assign a few additional job seekers to this person (as Job Developer) and click "Update" |
+| 7 | The Job Developer will be notified of the new assignments (email and popup) |
+| 8 | In the main menu, click on Admin > Job Properties |
+| 9 | Here, the admin can manage job specialties (representing areas of focus for job placement activity than be associated with Job Developers) and job skills (which can be assigned to a job). |
+| 10 | Experiment with deleting (click the "X"), editing (click the name), or adding a speciality or skill |
 
 
 
