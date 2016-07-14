@@ -127,7 +127,7 @@ The process for a company to become registered in PETS is:
 | 9 | On the next page, click the "Approve" button. |
 | 10 | The company status now changes to "Active", and a message appears at the top of the page: "Company contact has been notified of registration approval." |
 | 11 | The company contact receives an email with subject "Registration approved". |
-| 12 | The company contact also receives an email with subject "Confirmation instructions".  Click on the link in that email ("Confirm my account").  This will bring you a login screen (with a message at the top: "Your email address has been successfully confirmed.".  Login with the credentials entered in the company registration form. |
+| 12 | The company contact also receives an email with subject "Confirmation instructions".  Click on the link in that email ("Confirm my account").  This will bring you a login screen (with a message at the top: "Your email address has been successfully confirmed".  Login with the credentials entered in the company registration form. |
 
 ### Demo #6: Create Job
 
