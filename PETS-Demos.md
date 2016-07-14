@@ -105,6 +105,30 @@ This demo will exercise a few of the features available to an agency admin.
 
 ### Demo #5: Company Registration
 
+The process for a company to become registered in PETS is:
+
+1. A company person requests registration by entering company information as well as his or her contact information.
+2. All agency people receive a notification of the request (email and popup).
+3. The agency reviews the request and either approves or denies the request.
+4. If the request is denied, an email is sent to the company contact notifying the company of the denial.
+5. If approved, an email is sent to the company contact notifying the company of the approval (and also telling the company contact that he or she is now the default "company admin").
+6. The company contact is also sent a Devise email with a link to confirm their PETS account (just like that received by a job seeker when they register in PETS).
+
+| Step | Description |
+| --- | --- |
+| 1 | In **non-default browser**, login as the agency admin |
+| 2 | Start the **default browser** - you should be on the "welcome" page |
+| 3 | On that page, click the "request PETS registration" link |
+| 4 | Fill out the information on the registration form.  Be sure to use an email address - for the company contact - that you have access to (see discussion of email address above in "General items to be aware of").  Click "Create". |
+| 5 | An email (subject: "Pending approval") will be sent to that address explaining the next step in the process. |
+| 6 | The agency admin (in **non-default browser**) should see a notification that the company has registered.  An email will also be sent. |
+| 7 | Switch to the **non-default browser**.  In the main menu, go to Admin > Agency and Partner Companies. |
+| 8 | Under "Companies", click on the name of the company (showing *Status* as "Pending Registration"). |
+| 9 | On the next page, click the "Approve" button. |
+| 10 | The company status now changes to "Active", and a message appears at the top of the page: "Company contact has been notified of registration approval." |
+| 11 | The company contact receives an email with subject "Registration approved". |
+| 12 | The company contact also receives an email with subject "Confirmation instructions".  Click on the link in that email ("Confirm my account").  This will bring you a login screen (with a message at the top: "Your email address has been successfully confirmed.".  Login with the credentials entered in the company registration form. |
+
 ### Demo #6: Create Job
 
 ### Demo #7: Search Jobs
