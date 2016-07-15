@@ -1,13 +1,17 @@
 This is an outline of useful material to review with a new team member.
 
 ## Project Overview
-* Client Organization: This is a "jobs agency" called MET|PLUS, based in Detroit, Michigan.  It is non-profit and its mission it help job seekers get jobs.  This includes providing various types of assistance, including job training, guidance, and other services.  Description:
+**Client Organization**: This is a "jobs agency" called MET|PLUS, based in Detroit, Michigan.  It is non-profit and its mission it help job seekers get jobs.  This includes providing various types of assistance, including job training, guidance, and other services.  Description:
 
 > Michigan Employment & Training Plus, (MET|PLUS) is a 501(c)(3) Vocational Training non-profit organization that strives to assist Michigan job seekers with invaluable training and job development that will put them on a career path to success. Our focus is helping dedicated job seekers with free career information, job insight, skill building and resources needed to effectively help them join the workforce and provide a more fruitful life for them and their families.
 
+A good mission statement for MET|PLUS would be this:
+
+> We want to contribute our knowledge and talents to the rebuilding of Michigan's neglected and damaged communities with various MET|PLUS projects. 
+
 The agency owner (Chet) has approached Agile Ventures and requested help in build a SaaS app that will help manage many activities involved in achieving this mission.  We have been told that there is no known software package available that is tuned to the needs of this kind of jobs agency.
 
-* The client representative (Chet) is tech-savvy and wants a lot of features, but is also patient with us and understands that most of us on the team are learning and doing this for the first time.  As such, this is a great project for both experience and beginning developers.
+**Client representative**: Chet is tech-savvy and wants a lot of features, but is also patient with us and understands that most of us on the team are learning and doing this for the first time.  As such, this is a great project for both experience and beginning developers.
 	
 ## System Overview
 * Purpose of SaaS app
