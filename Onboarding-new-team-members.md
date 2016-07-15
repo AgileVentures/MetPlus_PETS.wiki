@@ -11,7 +11,7 @@ A good mission statement for MET|PLUS would be this:
 
 The agency owner (Chet) has approached Agile Ventures and requested help in build a SaaS app that will help manage many activities involved in achieving this mission.  We have been told that there is no known software package available that is tuned to the needs of this kind of jobs agency.
 
-**Client representative**: Chet is tech-savvy and wants a lot of features, but is also patient with us and understands that most of us on the team are learning and doing this for the first time.  As such, this is a great project for both experience and beginning developers.
+**Client representative**: Chet is tech-savvy and wants a lot of features, but is also patient with us and understands that most of us on the team are learning and doing this for the first time.  As such, this is a great project for both experienced and beginning developers.
 	
 ## System Overview
 * Purpose of SaaS app
