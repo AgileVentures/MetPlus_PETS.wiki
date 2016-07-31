@@ -131,6 +131,16 @@ The process for a company to become registered in PETS is:
 
 ### Demo #6: Create Job
 
+| Step | Description |
+| --- | --- |
+| 1 | Login as a [company contact](https://github.com/AgileVentures/MetPlus_PETS/wiki/Onboarding-new-team-members#seeded-login-accounts) |
+| 2 | In the page footer, click "Post jobs" |
+| 3 | In the job form, fill out the shown fields. ('Job Location' allows selection of an address from all addresses associated with the company, 'Company Job ID' is a tracking number internal to the company and can be any text). |
+| 4 | Click "Add Job Skill".  Select a job skill, check "Required", and set "Min Years" to any value. |
+| 5 | Repeat prior step (you can add as many skills as are required/nice-to-have for the job) |
+| 6 | Click "Create" (if errors are shown, correct those and repeat this step) |
+| 7 | Click "Home" in the main menu.  You should see your added job under "All Widgets, Inc. jobs" |
+
 ### Demo #7: Search Jobs
 
 ### Demo #8: Apply to Job
