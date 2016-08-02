@@ -143,4 +143,16 @@ The process for a company to become registered in PETS is:
 
 ### Demo #7: Search Jobs
 
+| Step | Description |
+| --- | --- |
+| 1 | Go to the welcome page and click "Jobs" in the main menu (no need to login) |
+| 2 | Click the "Search Jobs" button.  This will default to showing all jobs. |
+| 3 | Click the "Show Search Form" link. This is the form for entering search criteria. |
+| 4 | Click the "Search Help" link.  This shows instructions for how to use the form. Dismiss that when done. |
+| 5 | In the field "Title contains any", enter "regional program" (these individual terms can be separated with spaces or a comma).  Click the "Search Jobs" button |
+| 6 | The page should indicate a number of 14 jobs were found that matched the search criteria.  The job title for each will contain one or both of the search words.  Note that search terms in the results list are highlighted (light yellow). | 7 | Perform other searches as desired (click "Show Search Form" each time to perform another search) |
+
+
+
+
 ### Demo #8: Apply to Job
