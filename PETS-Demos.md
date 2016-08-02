@@ -170,8 +170,15 @@ For this demo, only the first action will be shown.
 
 1. Job Developer created (Demo #1)
 2. Job Seeker created (Demo #2)
+3. Job Developer has assigned self to Job Seeker (Demo #3)
 
 | Step | Description |
 | --- | --- |
 | 1 | In **non-default browser**, login as the Job Developer |
-| 2 | In **default browser**, login as the job seeker |
+| 2 | In **default browser**, login as the Job Seeker |
+| 3 | In the main menu, click the "Jobs" link |
+| 4 | Click the title of one of the jobs in the "list of job opportunities" |
+| 5 | In the job display view, click the "Click Here to Apply Online" link at the bottom of the page |
+| 6 | Click "Apply Now" in the dialog box.  You will then see a "congratulations" page with more information about "next steps". |
+| 7 | In the Job Developer's browser, you will see a popup notification of the job application. An email will also be sent to the Job Developer. |
+
