@@ -156,3 +156,22 @@ The process for a company to become registered in PETS is:
 
 
 ### Demo #8: Apply to Job
+
+In this demo, a job seeker will apply to a job.  When that happens, the following occurs:
+
+1. The job seeker's Job Developer is notified.
+2. The job seeker's Case Manager is notified (browser popup and email).
+3. The company person associated with the job is notified.
+4. A task is added to the company admin's task list that indicates that a job application needs to be reviewed.
+
+For this demo, only the first action will be shown.
+
+**Prerequisites**
+
+1. Job Developer created (Demo #1)
+2. Job Seeker created (Demo #2)
+
+| Step | Description |
+| --- | --- |
+| 1 | In **non-default browser**, login as the Job Developer |
+| 2 | In **default browser**, login as the job seeker |
