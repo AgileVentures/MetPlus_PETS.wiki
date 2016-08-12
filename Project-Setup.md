@@ -57,7 +57,7 @@ $ bundle exec rake cucumber
 
 Discuss any errors with the team.
 
-### Step 5. Start the server
+### Step 6. Start the server
 
 ```shell
 $ bundle exec rails s
