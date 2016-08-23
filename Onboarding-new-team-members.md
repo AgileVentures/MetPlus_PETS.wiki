@@ -65,6 +65,7 @@ The agency owner (Chet) has approached Agile Ventures and requested help in buil
 
 ## Team process
   * Scrum meeting every weekday, 5:15 PM EST
+  * Scrum meeting Monday, Wednesday and Friday, 7:00 AM EST (oriented towards team members for whom the 5:15 PM scrum is not viable)
   * Slack channels
     * #metplus
     * #metplus-notify
