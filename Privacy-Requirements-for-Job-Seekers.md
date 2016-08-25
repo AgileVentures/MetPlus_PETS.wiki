@@ -10,6 +10,6 @@ Aspects:
   - Allow a job developer to submit a job application on behalf of a job seeker?
   - Allow an employer to contact job seeker directly? (via visibility of email, phone number, other contact info to be added later)
   - An employer will be able to search for job seekers (front end, DB search - skills, location, job category, etc.).  Can that employer view résumés of job seekers included in the search results?
-    - Note: we will probably always allow an employer to contact the job developer for a job seeker, and express interest in learning more about the job seeker
+    - Note: we will probably always allow an employer to contact the *job developer* assigned to the job seeker, and express interest in learning more about the job seeker
   - An employer will be able to match a job against résumés (back end, cruncher).  Can that employer view résumés of job seekers included in the match results?
-    - Note: we will probably always allow an employer to contact the job developer for a job seeker, and express interest in learning more about the job seeker
+    - Note: we will probably always allow an employer to contact the *job developer* assigned to the job seeker, and express interest in learning more about the job seeker
