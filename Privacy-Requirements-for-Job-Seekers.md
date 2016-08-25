@@ -14,11 +14,11 @@ Questions regarding job seeker control over their information to be discussed wi
   - Can the employer view the job seeker's résumé?
   - Can the employer contact the job seeker directly? (via visibility of phone, email, etc.)
 
-    > Note: we will probably always allow an employer to contact the *job developer* assigned to the job seeker, and express interest in learning more about the job seeker
+    > Note: we will probably allow an employer to contact the *job developer* assigned to the job seeker, and express interest in learning more about the job seeker - is this OK?
 3. An employer will be able to search for job seekers (front end, DB search - skills, location, job category, etc.).  *For a job seeker included in the search results*:
   - Can the employer view the job seeker's résumé?
   - Can the employer contact the job seeker directly? (via visibility of phone, email, etc.)
 
-    > Note: we will probably always allow an employer to contact the *job developer* assigned to the job seeker, and express interest in learning more about the job seeker
+    > Note: we will probably allow an employer to contact the *job developer* assigned to the job seeker, and express interest in learning more about the job seeker - is this OK?
 
 Note that item #3 above (direct search for job seekers based on attributes such as skills, etc) will *not* be included in the MVP (first release).  However, items 1 and 2 are planned to be included in the MVP.
