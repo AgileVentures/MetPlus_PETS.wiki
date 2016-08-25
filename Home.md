@@ -13,3 +13,4 @@ Welcome to the MetPlus_PETS wiki!
   2. [Add an event, notification(s), and associated task(s)](https://github.com/AgileVentures/MetPlus_PETS/wiki/Add-an-event,-notification(s),-and-task(s))
 8. Design Considerations
   1. [Validating Phone Numbers](https://github.com/AgileVentures/MetPlus_PETS/wiki/Validating-Phone-(and-fax)-Numbers)
+  2. [Privacy Restrictions for Job Seekers](https://github.com/AgileVentures/MetPlus_PETS/wiki/Privacy-Requirements-for-Job-Seekers)
