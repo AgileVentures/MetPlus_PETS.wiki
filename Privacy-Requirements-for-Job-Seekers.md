@@ -4,7 +4,7 @@ The job seeker (JS) probably needs to be able to specify if they want to be visi
 
 For example, a JS who currently is employed, and is looking for another job, may want their skills, job category, location etc. to be visible to potential employers - but not want their name to be visible.
 
-Questions regarding job seeker control over their information - to be discussed with the client:
+The following questions pertain to job seeker control over their information.  That is, these questions relate to whether or not an individual job seeker will be able to control visibility to specific aspects of the their information in PETS.  These are the key questions to resolve with the client.
 
 1. Allow a job developer to submit a job application on behalf of a job seeker?
 
