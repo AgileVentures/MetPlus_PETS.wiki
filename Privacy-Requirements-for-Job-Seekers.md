@@ -7,15 +7,15 @@ For example, a JS who currently is employed, and is looking for another job, may
 We need to discuss this with the client, design an approach and then reach final consensus and approval before proceeding.
 
 Aspects:
-  - Allow a job developer to submit a job application on behalf of a job seeker?
-  - An employer will be able to search for job seekers (front end, DB search - skills, location, job category, etc.).  
-    - Can the employer view résumés of job seekers included in the search results?
-    - Can the employer contact a job seeker directly? (via visibility of email, phone number, etc.)
 
-      > Note: we will probably always allow an employer to contact the *job developer* assigned to the job seeker, and express interest in learning more about the job seeker
+1. Allow a job developer to submit a job application on behalf of a job seeker?
+2. An employer will be able to match a job against résumés (back end, cruncher).  
+  - Can the employer view résumés of job seekers included in the match results?
+  - Can the employer contact a job seeker directly?
 
-  - An employer will be able to match a job against résumés (back end, cruncher).  
-    - Can the employer view résumés of job seekers included in the match results?
-    - Can the employer contact a job seeker directly?
+    > Note: we will probably always allow an employer to contact the *job developer* assigned to the job seeker, and express interest in learning more about the job seeker
+3. An employer will be able to search for job seekers (front end, DB search - skills, location, job category, etc.).  
+  - Can the employer view résumés of job seekers included in the search results?
+  - Can the employer contact a job seeker directly? (via visibility of email, phone number, etc.)
 
-      > Note: we will probably always allow an employer to contact the *job developer* assigned to the job seeker, and express interest in learning more about the job seeker
+    > Note: we will probably always allow an employer to contact the *job developer* assigned to the job seeker, and express interest in learning more about the job seeker
