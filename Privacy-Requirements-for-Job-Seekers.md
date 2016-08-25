@@ -17,4 +17,4 @@ Aspects:
   - An employer will be able to match a job against résumés (back end, cruncher).  
     - Can the employer view résumés of job seekers included in the match results?
     - Can the employer contact a job seeker directly?
-    - Note: we will probably always allow an employer to contact the *job developer* assigned to the job seeker, and express interest in learning more about the job seeker
+      > Note: we will probably always allow an employer to contact the *job developer* assigned to the job seeker, and express interest in learning more about the job seeker
