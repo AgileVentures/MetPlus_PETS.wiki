@@ -1,12 +1,10 @@
 We will be implementing capability in PETS that allows employers (company people) to find job seekers, review their credentials and contact job seekers (and/or the job seeker's job developer).
 
-The job seeker (JS) needs to be able to specify if they want to be visible to employers, and exactly what aspects of their information are to be made visible.
+The job seeker (JS) probably needs to be able to specify if they want to be visible to employers, and exactly what aspects of their information are to be made visible (this assumption to be verified with client).
 
 For example, a JS who currently is employed, and is looking for another job, may want their skills, job category, location etc. to be visible to potential employers - but not want their name to be visible.
 
-We need to discuss this with the client, design an approach and then reach final consensus and approval before proceeding.
-
-Questions regarding job seeker control over their information:
+Questions regarding job seeker control over their information to be discussed with the client:
 
 1. Allow a job developer to submit a job application on behalf of a job seeker?
 
@@ -22,3 +20,5 @@ Questions regarding job seeker control over their information:
   - Can the employer contact the job seeker directly? (via visibility of phone, email, etc.)
 
     > Note: we will probably always allow an employer to contact the *job developer* assigned to the job seeker, and express interest in learning more about the job seeker
+
+Note that item #3 above (direct search for job seekers based on attributes such as skills, etc) will *not* be included in the MVP (first release).  However, items 1 and 2 are planned to be included in the MVP.
