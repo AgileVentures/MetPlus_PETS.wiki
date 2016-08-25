@@ -12,12 +12,12 @@ Questions regarding job seeker control over their information:
 
   > We have developed a feature that allows a job developer to submit a job application to a job on behalf of one of his/her assigned job seekers.  Should the job seeker be able to disallow this?
 
-2. An employer will be able to match a job against résumés (back end, cruncher).  For a job seeker included in the match results:
+2. An employer will be able to match a job against résumés (back end, cruncher).  *For a job seeker included in the match results*:
   - Can the employer view the job seeker's résumé?
   - Can the employer contact the job seeker directly? (via visibility of phone, email, etc.)
 
     > Note: we will probably always allow an employer to contact the *job developer* assigned to the job seeker, and express interest in learning more about the job seeker
-3. An employer will be able to search for job seekers (front end, DB search - skills, location, job category, etc.).  For a job seeker included in the search results:
+3. An employer will be able to search for job seekers (front end, DB search - skills, location, job category, etc.).  *For a job seeker included in the search results*:
   - Can the employer view the job seeker's résumé?
   - Can the employer contact the job seeker directly? (via visibility of phone, email, etc.)
 
