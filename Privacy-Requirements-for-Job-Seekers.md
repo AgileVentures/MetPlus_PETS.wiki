@@ -33,4 +33,6 @@ The following questions pertain to job seeker control over their information.  T
 
     > Note: we will probably allow an employer to contact the *job developer* assigned to the job seeker, and express interest in learning more about the job seeker - is this OK?
 
+  **August 26: Since the same considerations apply here as for item #2, the same decisions will apply.**
+
 Note that item #3 above (direct search for job seekers based on attributes such as skills, etc) will *not* be included in the MVP (first release).  However, items 1 and 2 are planned to be included in the MVP.
