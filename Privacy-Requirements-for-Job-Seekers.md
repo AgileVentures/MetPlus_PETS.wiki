@@ -24,7 +24,7 @@ The following questions pertain to job seeker control over their information.  T
 
   - **The employer will not be able to view the job seeker's résumé.**
   - **The employer will not be able to contact the job seeker directly.**
-  - **There will be a mechanism for the employer to contact the job seeker's Job Developer, and ask for follow up action (this should include a text entry field for the employer to specify desired action (submit a job application for the job seeker, find out more information about the job seeker, have the job developer call the employer contact, etc.)**
+  - **There will be a mechanism for the employer to contact the job seeker's Job Developer, and ask for follow up action (this should include a text entry field for the employer to specify desired action (submit a job application for the job seeker, find out more information about the job seeker, have the job developer call the employer contact, etc.))**
   - **Note: we will have to provide a mechanism for the employer to express interest even though there is no Job Developer assigned to the job seeker.  Perhaps the communication is directed to the agency admin(s).**
 
 3. An employer will be able to search for job seekers (front end, DB search - skills, location, job category, etc.).  *For a job seeker included in the search results*:
