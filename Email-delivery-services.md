@@ -11,7 +11,7 @@ Useful sources of information:
 | Next tier | 500,000 emails; $0.00050/email | 40,000 emails; $9.95/mo | $1.50 /thousand emails |
 | Next tier price - 10K emails | $5  | $9.95 | $15 |
 | Next tier price - 40K emails | $20 | $9.95 | $60 |
-| Documentation | Extensive |||
+| Documentation | Extensive | Extensive ||
 | Logs (free account/no CC) | 2 days |||
 | Reporting | Extensive |||
 | Test support (API) | Yes, emails accepted but not sent, no charge for emails. |||
@@ -20,4 +20,5 @@ Useful sources of information:
 | Other features of interest | jQuery plugin provides email validation for forms, including format, DNS/MX lookups, support for provider grammar (e.g. gmail: myaddr+sometag@gmail.com) |||
 | Comments | Notable in that *all* features are available to free accounts. Also, clearly focused on developers, and not trying to compete in the marketing email space. |||
 
-All services support email send via SMTP or API.
+All services support sending email send via SMTP or API.
+All services support event notifications via webhooks.
