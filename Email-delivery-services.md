@@ -19,14 +19,15 @@ All services support push notifications via web hooks (e.g. email delivered, ope
 
 # Other Criteria
 
-| **Criteria** | **Mailgun** | **Sendgrid** | **Postmark** |
-| Documentation | Extensive | Extensive ||
-| Reporting | Extensive, 7 days | Extensive, 7 days ||
-| Test support (API) | Yes, emails accepted but not sent, no charge for emails. | [We do not offer a true “sandbox” environment](https://sendgrid.com/docs/Classroom/Basics/API/does_sendgrid_offer_a_sandbox_or_test_environment.html)||
-| Availability | Can't find long-term stats.  Operational status and incident history available. |||
-| Incoming email | Routes (ala Rails) can be defined, and email can be sent to app via HTTP or forwarded to another address. Routes defined via control panel or code. |||
-| Other features of interest | jQuery plugin provides email validation for forms, including format, DNS/MX lookups, support for provider grammar (e.g. gmail: myaddr+sometag@gmail.com) |||
-| Comments | Notable in that *all* features are available to free accounts. Also, clearly focused on developers, and not trying to compete in the marketing email space. |||
+| **Criteria** | **Mailgun** | **Sendgrid** |
+| --- | --- | --- | --- |
+| Documentation | Extensive | Extensive |
+| Reporting | Extensive, 7 days | Extensive, 7 days |
+| Test support (API) | Yes, emails accepted but not sent, no charge for emails. | [We do not offer a true “sandbox” environment](https://sendgrid.com/docs/Classroom/Basics/API/does_sendgrid_offer_a_sandbox_or_test_environment.html)|
+| Availability | Can't find long-term stats.  Operational status and incident history available. ||
+| Incoming email | Routes (ala Rails) can be defined, and email can be sent to app via HTTP or forwarded to another address. Routes defined via control panel or code. ||
+| Other features of interest | jQuery plugin provides email validation for forms, including format, DNS/MX lookups, support for provider grammar (e.g. gmail: myaddr+sometag@gmail.com) ||
+| Comments | Notable in that *all* features are available to free accounts. Also, clearly focused on developers, and not trying to compete in the marketing email space. ||
 
 All services support sending email send via SMTP or API.
 All services support push notifications via web hooks (e.g. email delivered, opened, etc.).
