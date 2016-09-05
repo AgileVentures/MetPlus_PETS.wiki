@@ -18,7 +18,7 @@ Useful sources of information:
 
 | **Criteria** | **Mailgun** | **Sendgrid** |
 | --- | :------- | :------- |
-| Documentation | Extensive | Extensive |
+| Documentation | [Extensive](https://documentation.mailgun.com) | [Extensive](https://sendgrid.com/docs/API_Reference/Web_API/parse_settings.html) |
 | Reporting | Extensive, 7 days | Extensive, 7 days |
 | Test support (API) | Yes, emails accepted but not sent, no charge for emails. | [We do not offer a true “sandbox” environment](https://sendgrid.com/docs/Classroom/Basics/API/does_sendgrid_offer_a_sandbox_or_test_environment.html)|
 | Availability | Can't find long-term stats.  Operational status and incident history available. | Can't find long-term stats.  Operational status and incident history available. |
