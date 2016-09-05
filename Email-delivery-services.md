@@ -20,6 +20,6 @@ Useful sources of information:
 | Incoming email ||||
 | Other features of interest ||||
 | Other services (at extra cost) ||||
-| Comments | Notable in that *all* features are available to free accounts |||
+| Comments | Notable in that *all* features are available to free accounts. Also, clearly focused on developers, and not trying to compete in the marketing email space. |||
 
 All services support email send via SMTP or API.
