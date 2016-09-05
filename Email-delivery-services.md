@@ -14,9 +14,6 @@ Useful sources of information:
 | Next tier price - 10K emails | $5  | $9.95 | $15 |
 | Next tier price - 40K emails | $20 | $9.95 | $60 |
 
-All services support sending email send via SMTP or API.
-All services support push notifications via web hooks (e.g. email delivered, opened, etc.).
-
 # Other Criteria
 
 | **Criteria** | **Mailgun** | **Sendgrid** |
@@ -29,5 +26,5 @@ All services support push notifications via web hooks (e.g. email delivered, ope
 | Other features of interest | jQuery plugin provides email validation for forms, including format, DNS/MX lookups, support for provider grammar (e.g. gmail: myaddr+sometag@gmail.com) ||
 | Comments | Notable in that *all* features are available to free accounts. Also, clearly focused on developers, and not trying to compete in the marketing email space. ||
 
-All services support sending email send via SMTP or API.
-All services support push notifications via web hooks (e.g. email delivered, opened, etc.).
+- All services support sending email send via SMTP or API.
+- All services support push notifications via web hooks (e.g. email delivered, opened, etc.).
