@@ -13,10 +13,9 @@ Useful sources of information:
 | Next tier price - 40K emails | $20 | $9.95 | $60 |
 | Documentation | Extensive |||
 | Logs (free account/no CC) | 2 days |||
-| Reporting ||||
-| Dev/test/prod support ||||
-| Delivery assurance ||||
-| Availability (last 9 months ||||
+| Reporting | Extensive |||
+| Test support (API) | Yes, emails accepted but not sent, no charge for emails. |||
+| Availability | Can't find long-term stats.  Operational status and incident history available. |||
 | Incoming email ||||
 | Other features of interest ||||
 | Other services (at extra cost) ||||
