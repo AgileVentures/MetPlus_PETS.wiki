@@ -20,5 +20,6 @@ Useful sources of information:
 | Incoming email ||||
 | Other features of interest ||||
 | Other services (at extra cost) ||||
+| Comments | Notable in that *all* features are available to free accounts |||
 
 All services support email send via SMTP or API.
