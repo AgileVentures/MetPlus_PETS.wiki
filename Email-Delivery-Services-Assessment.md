@@ -1,10 +1,10 @@
-# Useful sources of information:
+## Useful sources of information:
 
 1. [10 email services](http://blog.mashape.com/list-of-10-email-apis/)
 2. [Transactional Email - 7 best services](https://zapier.com/learn/ultimate-guide-to-email-marketing-apps/best-transactional-email-sending-services/)
 3. [Heroku Add-ons - email](https://elements.heroku.com/addons/#email-sms)
 
-# Pricing Criteria
+## Pricing Criteria
 
 | **Criteria** | **Mailgun** | **Sendgrid** | **Postmark** |
 | --- | --- | --- | --- | --- |
@@ -15,7 +15,7 @@
 | Next tier price - 40K emails | $20 | $9.95 | $60 |
 
 **As a result of pricing review, I decided to focus on just Sendgrid and Mailgun.**
-# Other Criteria
+## Other Criteria
 
 | **Criteria** | **Mailgun** | **Sendgrid** |
 | --- | :------- | :------- |
@@ -30,6 +30,6 @@
 - All services support sending email via SMTP or API.
 - All services support push notifications via web hooks (e.g. email delivered, opened, etc.).
 
-# Conclusion
+## Conclusion
 
 Based on (admittedly quick) review of all criteria, against our current and prospective needs, it appears that Mailgun is the best fit for PETS.
