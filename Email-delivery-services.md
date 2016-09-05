@@ -6,12 +6,13 @@ Useful sources of information:
 
 | **Criteria** | **Mailgun** | **Sendgrid** | **Postmark** |
 | --- | --- | --- | --- | --- |
-| Free plan - messages/month | 10,000 | 12,000 | First 25,000 emails free |
-| Credit Card required | No | No | No |
+| Free emails | 10,000/mo | 12,000/mo | First 25,000 |
+| Credit Card (CC) required | No | No | No |
 | Next tier | 500,000 emails; $0.00050/email | 40,000 emails; $9.95/mo | $1.50 /thousand emails |
 | Next tier price - 10K emails | $5  | $9.95 | $15 |
 | Next tier price - 40K emails | $20 | $9.95 | $60 |
-| Documentation ||||
+| Documentation | Extensive |||
+| Logs (free account/no CC) | 2 days |||
 | Reporting ||||
 | Dev/test/prod support ||||
 | Delivery assurance ||||
@@ -19,3 +20,5 @@ Useful sources of information:
 | Incoming email ||||
 | Other features of interest ||||
 | Other services (at extra cost) ||||
+
+All services support email send via SMTP or API.
