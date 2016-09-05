@@ -22,7 +22,7 @@ Useful sources of information:
 | Reporting | Extensive, 7 days | Extensive, 7 days |
 | Test support (API) | Yes, emails accepted but not sent, no charge for emails. | [We do not offer a true “sandbox” environment](https://sendgrid.com/docs/Classroom/Basics/API/does_sendgrid_offer_a_sandbox_or_test_environment.html)|
 | Availability | Can't find long-term stats.  Operational status and incident history available. | Can't find long-term stats.  Operational status and incident history available. |
-| Incoming email | Routes (ala Rails) can be defined, and email can be sent to app via HTTP or forwarded to another address. Routes defined via control panel or code. | Can [parse incoming email](https://sendgrid.com/docs/API_Reference/Web_API/parse_settings.html) and deliver via POST to specified URL. (limited to one such URL). |
+| Incoming email | [Routes](https://documentation.mailgun.com/user_manual.html#routes) (ala Rails) can be defined, and email can be sent to app via HTTP or forwarded to another address. Routes defined via control panel or code. | Can [parse incoming email](https://sendgrid.com/docs/API_Reference/Web_API/parse_settings.html) and deliver via POST to specified URL. (limited to one such URL). |
 | Other features of interest | [jQuery plugin](https://github.com/mailgun/validator-demo) provides email validation for forms, including format, DNS/MX lookups, support for provider grammar (e.g. gmail: myaddr+sometag@gmail.com) ||
 | Comments | Notable in that *all* features are available to free accounts. Also, clearly focused on 1) developers, and 2) transactional email, and not trying to compete in the marketing email space. ||
 
