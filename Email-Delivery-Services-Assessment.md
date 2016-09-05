@@ -6,7 +6,7 @@
 
 ## Pricing Criteria
 
-| **Criteria** | **Mailgun** | **Sendgrid** | **Postmark** |
+| **Criteria** | **[Malign](http://www.mailgun.com)** | **Sendgrid** | **Postmark** |
 | --- | --- | --- | --- | --- |
 | Free emails | 10,000/mo | 12,000/mo | First 25,000 |
 | Credit Card (CC) required | No | No | No |
