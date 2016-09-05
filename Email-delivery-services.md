@@ -17,7 +17,7 @@ Useful sources of information:
 # Other Criteria
 
 | **Criteria** | **Mailgun** | **Sendgrid** |
-| --- | --- | --- | --- |
+| --- | :---: | :-------: |
 | Documentation | Extensive | Extensive |
 | Reporting | Extensive, 7 days | Extensive, 7 days |
 | Test support (API) | Yes, emails accepted but not sent, no charge for emails. | [We do not offer a true “sandbox” environment](https://sendgrid.com/docs/Classroom/Basics/API/does_sendgrid_offer_a_sandbox_or_test_environment.html)|
