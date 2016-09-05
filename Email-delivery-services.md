@@ -4,6 +4,8 @@ Useful sources of information:
 2. [Transactional Email - 7 best services](https://zapier.com/learn/ultimate-guide-to-email-marketing-apps/best-transactional-email-sending-services/)
 3. [Heroku Add-ons - email](https://elements.heroku.com/addons/#email-sms)
 
+# Pricing Criteria
+
 | **Criteria** | **Mailgun** | **Sendgrid** | **Postmark** |
 | --- | --- | --- | --- | --- |
 | Free emails | 10,000/mo | 12,000/mo | First 25,000 |
@@ -11,6 +13,13 @@ Useful sources of information:
 | Next tier | 500,000 emails; $0.00050/email | 40,000 emails; $9.95/mo | $1.50 /thousand emails |
 | Next tier price - 10K emails | $5  | $9.95 | $15 |
 | Next tier price - 40K emails | $20 | $9.95 | $60 |
+
+All services support sending email send via SMTP or API.
+All services support push notifications via web hooks (e.g. email delivered, opened, etc.).
+
+# Other Criteria
+
+| **Criteria** | **Mailgun** | **Sendgrid** | **Postmark** |
 | Documentation | Extensive | Extensive ||
 | Reporting | Extensive, 7 days | Extensive, 7 days ||
 | Test support (API) | Yes, emails accepted but not sent, no charge for emails. | [We do not offer a true “sandbox” environment](https://sendgrid.com/docs/Classroom/Basics/API/does_sendgrid_offer_a_sandbox_or_test_environment.html)||
