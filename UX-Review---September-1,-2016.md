@@ -1,3 +1,5 @@
+[UX Review video](https://www.youtube.com/watch?v=bxhmpuNkFrc&feature=youtu.be)
+
 | UI Aspect | Observation | Resolution | Story(s) |
 | --- | --- | --- | --- |
 | Landing Page | Too wordy - move some text to "About" page |||
