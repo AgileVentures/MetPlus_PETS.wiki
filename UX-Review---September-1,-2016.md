@@ -11,3 +11,4 @@
 | Agency Admin | Consider breaking up the two admin dashboard pages into separate pages. |||
 |              | In form for sending invitation to new agency person, add view of what the invite email looks like. (also, consider allowing the user to edit the contents of that email - LocalSupport allows that) |||
 | Demo page (wiki) | Provide demo description in form of an acceptance test. |||
+| Company person home | Consider breaking up the sections into separate pages (or use tabbed structure). |||
