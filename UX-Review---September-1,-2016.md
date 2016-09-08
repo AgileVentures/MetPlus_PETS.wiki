@@ -10,6 +10,7 @@
 |                         | BUG: Registration create failed (due to email auth error with Gmail).  When back arrow clicked in browser user was directed to a page showing all job seekers, with personal contact info. |||
 | Agency Admin | Consider breaking up the two admin dashboard pages into separate pages. |||
 |              | In form for sending invitation to new agency person, add view of what the invite email looks like. (also, consider allowing the user to edit the contents of that email - LocalSupport allows that) |||
+|              | Consider in-place editing (in dashboard page) of entities, rather than go to another 'edit' page. |||
 | Demo page (wiki) | Provide demo description in form of an acceptance test. |||
 |                  | Add more explicit link to the table of user roles, or replicate. (elsewhere on wiki) |||
 |                  | Add more explicit link to the table of login credentials, or replicate. (elsewhere on wiki) |||
