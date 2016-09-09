@@ -7,7 +7,7 @@
 |              | Add "Get Started" (or something similar) buttons for job seeker and company |||
 | Job Seeker Registration | Limit data entry fields to minimum required (email, password, name(?)) (Collect other data as and when needed) |||
 |                         | BUG: Phone number kicked back as "incorrect format", even though it should have been accepted 		(number as entered: "18084296600")  (10:12 in video) || #413 |
-|                         | BUG: Registration create failed (due to email auth error with Gmail).  When back arrow clicked in browser user was directed to a page showing all job seekers, with personal contact info. |||
+|                         | BUG: Registration create failed (due to email auth error with Gmail).  When back arrow clicked in browser user was directed to a page showing all job seekers, with personal contact info. || #414 |
 | Agency Admin | Consider breaking up the two admin dashboard pages into separate pages. |||
 |              | In form for sending invitation to new agency person, add view of what the invite email looks like. (also, consider allowing the user to edit the contents of that email - LocalSupport allows that) |||
 |              | Consider in-place editing (in dashboard page) of entities, rather than go to another 'edit' page. |||
