@@ -14,6 +14,8 @@ The following questions pertain to job seeker control over their information.  T
 
   **August 26: The job seeker will be able to control this feature. We will add a control element to the Job Seeker profile page where the job seeker can enable or disable this feature.**
 
+  **Sep 9 update: waffle story [#410](https://waffle.io/AgileVentures/MetPlus_tracker/cards/57d0887920af149a01e8ab54) created for this.**
+
 2. An employer will be able to match a job against résumés (back end, cruncher).  *For a job seeker included in the match results*:
   - Can the employer view the job seeker's résumé?
   - Can the employer contact the job seeker directly? (via visibility of phone, email, etc.)
@@ -26,6 +28,8 @@ The following questions pertain to job seeker control over their information.  T
   - **The employer will not be able to contact the job seeker directly.**
   - **There will be a mechanism for the employer to contact the job seeker's Job Developer, and ask for follow up action (this should include a text entry field for the employer to specify desired action (submit a job application for the job seeker, find out more information about the job seeker, have the job developer call the employer contact, etc.))**
   - **Note: we will have to provide a mechanism for the employer to express interest even though there is no Job Developer assigned to the job seeker.  Perhaps the communication is directed to the agency admin(s).**
+
+  **Sep 9 update: story [#411](https://waffle.io/AgileVentures/MetPlus_tracker/cards/57d08c47424e8af401dab65a) (company person search for job seekers matching job) references these privacy requirements.**
 
 3. An employer will be able to search for job seekers (front end, DB search - skills, location, job category, etc.).  *For a job seeker included in the search results*:
   - Can the employer view the job seeker's résumé?
