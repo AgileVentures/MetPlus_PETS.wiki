@@ -72,7 +72,7 @@ The agency owner (Chet) has approached Agile Ventures and requested help in buil
     * #general - scrum/standup notifications
     * #standup_notifications - scrum/standup notifications
   * PP as needed (someone is stuck, needs more orientation, etc.)
-  * Client meeting every two weeks - Fridays, 5:30 PM
+  * Client meeting every two weeks - Fridays, 5:30 PM EST
 		
 ## Seeded login accounts
 	
