@@ -82,6 +82,9 @@ The agency owner (Chet) has approached Agile Ventures and requested help in buil
   * Documents > Scrum > MVP Planning (list of required features for release 1 - green indicates complete)
   * Documents > System Behavior and Design (quick scan to see what's in here .... some of our design considerations are here and others in the project wiki (Github) (the wiki is preferred going forward))
 2. Stand up the application on your machine
+  * Review the code directories to get a feel for where everything is (standard Rails architecture).
+  * Scan some code - app code, javascript, cucumber, rspec
+  * Review DB schema (to get a feel - no need to absorb detail)
 3. Run through a few of the [demos](https://github.com/AgileVentures/MetPlus_PETS/wiki/PETS-Demos).
   - Note that the login credentials for various roles are at the bottom of this page
 4. Attend standups - see "Team process" above for times and notification channels (Slack)
