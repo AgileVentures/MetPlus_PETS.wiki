@@ -73,6 +73,20 @@ The agency owner (Chet) has approached Agile Ventures and requested help in buil
     * #standup_notifications - scrum/standup notifications
   * PP as needed (someone is stuck, needs more orientation, etc.)
   * Client meeting every two weeks - Fridays, 5:30 PM EST
+
+## Recommended steps to get oriented
+1. Review [Agile Ventures project](http://www.agileventures.org/projects/metplus) pages, especially
+  * 'About' description
+  * Documents > Project overview
+  * Documents > Client meetings (scan the latest 1 or 2 docs to get a flavor)
+  * Documents > Scrum > MVP Planning (list of required features for release 1 - green indicates complete)
+  * Documents > System Behavior and Design (quick scan to see what's in here .... some of our design considerations are here and others in the project wiki (Github) (the wiki is preferred going forward))
+2. Stand up the application on your machine
+3. Run through a few of the [demos](https://github.com/AgileVentures/MetPlus_PETS/wiki/PETS-Demos).
+  - Note that the login credentials for various roles are at the bottom of this page
+4. Attend standups - see "Team process" above for times and notification channels (Slack)
+5. On Slack, private message your github user name (not password) to responsible person - you will be added as a "collaborator" to our Github repo
+6. Review stories on [Waffle](https://waffle.io/AgileVentures/MetPlus_tracker) to find stories of interest, and discuss with the team
 		
 ## Seeded login accounts
 	
