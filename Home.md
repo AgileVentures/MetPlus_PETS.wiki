@@ -15,5 +15,6 @@ Welcome to the MetPlus_PETS wiki!
   1. [Validating Phone Numbers](https://github.com/AgileVentures/MetPlus_PETS/wiki/Validating-Phone-(and-fax)-Numbers)
   2. [Privacy Restrictions for Job Seekers](https://github.com/AgileVentures/MetPlus_PETS/wiki/Privacy-Requirements-for-Job-Seekers)
   3. [Email Delivery Services](https://github.com/AgileVentures/MetPlus_PETS/wiki/Email-Delivery-Services-Assessment)
-  4. UX/UI Design
+  4. [User authorizations matrix](https://docs.google.com/spreadsheets/d/1XmlNwVebV3ix1wU0GgXk39mOanHviDLZdod_xdnfqpE/edit#gid=0)
+  5. UX/UI Design
     * [UX Review - Sep. 1, 2016](https://github.com/AgileVentures/MetPlus_PETS/wiki/UX-Review---September-1,-2016)
