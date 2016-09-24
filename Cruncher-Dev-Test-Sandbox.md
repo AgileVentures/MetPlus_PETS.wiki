@@ -8,11 +8,34 @@ Allow résumé upload as in production.
 ### Download Résumé
 Allow résumé download as in production.
 
-### Match Résumés with job identifier
-.... canned responses
+### Match Résumés to job identifier
+Logic:
+  * For first 10 jobs (IDs), match with 10 résumés
+  * For every 5th job (after first 10), match with zero résumés
+  * Otherwise, match job with 5 résumés
+
+This logic is outlined below in Ruby.
+```
+resume_stars = [1.8, 4.1, 2.6, 4.9, 3.2]
+resume_stars += resume_stars
+
+resumes = {matcher1: []}
+
+if job_id.between? 1, 10
+  10.times do |n|
+    resume = Resume.find n+1
+    resumes[:matcher1] << {'resumeId'=>resume.id.to_s, 'stars'=>resume_stars[resume.id].to_s} if resume
+  end
+else if resume_id % 5 != 0
+  (job_id..job_id+4).each do |resume_id|
+    resume = Resume.find resume_id
+    resumes[:matcher1] << {'resumeId'=>resume_id.to_s, 'stars'=>resume_stars[resume_id-id].to_s} if resume
+  end
+end
+```
 
 ## Job Operations
-### Match jobs with résumé
+### Match jobs to résumé
 Logic:
   * For first 10 résumés (IDs), match with 10 jobs
   * For every 5th job (after first 10), match with zero jobs
@@ -25,16 +48,15 @@ job_stars += job_stars
 
 jobs = {matcher1: []}
 
-if id.between? 1, 10
+if resume_id.between? 1, 10
   10.times do |n|
     job = Job.find n+1
     jobs[:matcher1] << {'jobId'=>job.id.to_s, 'stars'=>job_stars[job.id].to_s} if job
   end
-else if id % 5 != 0
-  (id..id+4).each do |job_id|
+else if resume_id % 5 != 0
+  (resume_id..resume_id+4).each do |job_id|
     job = Job.find job_id
     jobs[:matcher1] << {'jobId'=>job_id.to_s, 'stars'=>job_stars[job_id-id].to_s} if job
   end
 end
 ```
-
