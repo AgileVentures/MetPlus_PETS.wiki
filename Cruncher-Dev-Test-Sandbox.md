@@ -18,17 +18,17 @@ Allow résumé upload as in production.
 job_stars = [3.1, 2.4, 4.2, 3.8, 4.7]
 job_stars += job_stars
 
-jobs = {}
+jobs = {matcher1: []}
 
 if id.between? 1, 10
   10.times do |n|
     job = Job.find n+1
-    jobs.add_job!(job.id, stars: (n+1).to_f/2) if job
+    jobs[:matcher1] << {'jobId'=>job.id.to_s, 'stars'=>job_stars[job.id].to_s} if job
   end
 else if id % 5 != 0
-  (id-2..id+2).each do |job_id|
+  (id..id+4).each do |job_id|
     job = Job.find job_id
-    jobs.add_job!(job_id, stars: job_stars[job_id-id+2]) if job
+    jobs[:matcher1] << {'jobId'=>job_id.to_s, 'stars'=>job_stars[job_id-id].to_s} if job
   end
 end
 ```
@@ -36,7 +36,6 @@ end
 
 
 load résumés with seed data ....
-
 
 
 
