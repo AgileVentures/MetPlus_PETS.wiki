@@ -18,6 +18,7 @@ Logic:
   * For every 5th job (after first 10), match with zero jobs
   * Otherwise, match résumé with 5 jobs
 
+This logic is outlined below in Ruby.
 ```
 job_stars = [3.1, 2.4, 4.2, 3.8, 4.7]
 job_stars += job_stars
@@ -36,5 +37,4 @@ else if id % 5 != 0
   end
 end
 ```
-
 
