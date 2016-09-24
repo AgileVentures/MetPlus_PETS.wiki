@@ -18,6 +18,8 @@ Allow résumé upload as in production.
 job_stars = [3.1, 2.4, 4.2, 3.8, 4.7]
 job_stars += job_stars
 
+jobs = {}
+
 if id.between? 1, 10
   10.times do |n|
     job = Job.find n+1
