@@ -16,7 +16,7 @@ Logic:
 
 This logic is outlined below in Ruby.
 ```
-resume_stars = [1.8, 4.1, 2.6, 4.9, 3.2]
+resume_stars = ['1.8', '4.1', '2.6', '4.9', '3.2']
 resume_stars += resume_stars
 
 resumes = {matcher1: []}
@@ -24,12 +24,12 @@ resumes = {matcher1: []}
 if job_id.between? 1, 10
   10.times do |n|
     resume = Resume.find n+1
-    resumes[:matcher1] << {'resumeId'=>resume.id.to_s, 'stars'=>resume_stars[resume.id].to_s} if resume
+    resumes[:matcher1] << {'resumeId'=>resume.id.to_s, 'stars'=>resume_stars[n]} if resume
   end
 else if resume_id % 5 != 0
   (job_id..job_id+4).each do |resume_id|
     resume = Resume.find resume_id
-    resumes[:matcher1] << {'resumeId'=>resume_id.to_s, 'stars'=>resume_stars[resume_id-id].to_s} if resume
+    resumes[:matcher1] << {'resumeId'=>resume_id.to_s, 'stars'=>resume_stars[resume_id-job_id]} if resume
   end
 end
 ```
@@ -43,7 +43,7 @@ Logic:
 
 This logic is outlined below in Ruby.
 ```
-job_stars = [3.1, 2.4, 4.2, 3.8, 4.7]
+job_stars = ['3.1', '2.4', '4.2', '3.8', '4.7']
 job_stars += job_stars
 
 jobs = {matcher1: []}
@@ -51,12 +51,12 @@ jobs = {matcher1: []}
 if resume_id.between? 1, 10
   10.times do |n|
     job = Job.find n+1
-    jobs[:matcher1] << {'jobId'=>job.id.to_s, 'stars'=>job_stars[job.id].to_s} if job
+    jobs[:matcher1] << {'jobId'=>job.id.to_s, 'stars'=>job_stars[n]} if job
   end
 else if resume_id % 5 != 0
   (resume_id..resume_id+4).each do |job_id|
     job = Job.find job_id
-    jobs[:matcher1] << {'jobId'=>job_id.to_s, 'stars'=>job_stars[job_id-id].to_s} if job
+    jobs[:matcher1] << {'jobId'=>job_id.to_s, 'stars'=>job_stars[job_id-resume_id]} if job
   end
 end
 ```
