@@ -1,3 +1,6 @@
+## URL to access sandbox
+The URL for the sandbox is the same as for the production version(s) of the Cruncher, with the exception that the version indicator in the production URL ('v1', 'v2', etc.) is replaced with 'v99999' in the sandbox API. (this is for all operations - authenticate, upload résumé, etc.)
+
 ## Authentication
 Perform same authentication as in production.
 
