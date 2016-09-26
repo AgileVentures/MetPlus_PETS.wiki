@@ -19,5 +19,5 @@ Welcome to the MetPlus_PETS wiki!
   5. UX/UI Design
     * [UX Review - Sep. 1, 2016](https://github.com/AgileVentures/MetPlus_PETS/wiki/UX-Review---September-1,-2016)
 9. Cruncher API
-  1. [Production versions 1 and 2:](http://joaopapereira.github.io/MetPlus_resumeCruncher/)
-  2. [Sandbox (dev and test):](https://github.com/AgileVentures/MetPlus_PETS/wiki/Cruncher-Dev-Test-Sandbox)
+  1. [Production versions 1 and 2](http://joaopapereira.github.io/MetPlus_resumeCruncher/)
+  2. [Sandbox (dev and test)](https://github.com/AgileVentures/MetPlus_PETS/wiki/Cruncher-Dev-Test-Sandbox)
