@@ -38,6 +38,13 @@ end
 ```
 
 ## Job Operations
+
+### Create a new job
+Allow job creation as in production.
+
+### Update a job
+Allow job update as in production.
+
 ### Match jobs to résumé
 Logic:
   * For first 10 résumés (IDs), match with 10 jobs
