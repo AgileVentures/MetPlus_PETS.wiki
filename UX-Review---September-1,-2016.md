@@ -17,6 +17,6 @@
 | Company person home | Consider breaking up the sections into separate pages, or provide other navigation mechanisms. (current structure requires scrolling down to discover what is available). |||
 | Edit agency person | Sort branches in select list. ||#447|
 |                    | Ambiguous language "Job Seekers for Job Developer role:".  Perhaps "Assign job seekers to \<name\> as job developer:" ||#448|
-|                    | ^^^ similarly for case manager assignment of job seekers |||
+|                    | ^^^ similarly for case manager assignment of job seekers ||#448|
 |                    | Consider in-place editing of person attributes in the person "show" page. |||
 |                    | Address potential for confusion between "agency" and (agency) "branch" |||
