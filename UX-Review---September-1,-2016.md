@@ -19,4 +19,4 @@
 |                    | Ambiguous language "Job Seekers for Job Developer role:".  Perhaps "Assign job seekers to \<name\> as job developer:" ||#448|
 |                    | ^^^ similarly for case manager assignment of job seekers ||#448|
 |                    | Consider in-place editing of person attributes in the person "show" page. |||
-|                    | Address potential for confusion between "agency" and (agency) "branch" |||
+|                    | Address potential for confusion between "agency" and (agency) "branch" ||#447|
