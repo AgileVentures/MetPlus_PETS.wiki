@@ -15,7 +15,7 @@
 |                  | Add more explicit link to the table of user roles, or replicate. (elsewhere on wiki) |||
 |                  | Add more explicit link to the table of login credentials, or replicate. (elsewhere on wiki) |||
 | Company person home | Consider breaking up the sections into separate pages, or provide other navigation mechanisms. (current structure requires scrolling down to discover what is available). |||
-| Edit agency person | Sort branches in select list. |||
+| Edit agency person | Sort branches in select list. ||#447|
 |                    | Ambiguous language "Job Seekers for Job Developer role:".  Perhaps "Assign job seekers to \<name\> as job developer:" |||
 |                    | ^^^ similarly for case manager assignment of job seekers |||
 |                    | Consider in-place editing of person attributes in the person "show" page. |||
