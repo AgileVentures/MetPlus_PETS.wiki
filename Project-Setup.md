@@ -48,6 +48,8 @@ That file will not be present in the environment because it is not maintained in
 $ bundle exec rake db:migrate
 $ bundle exec rake db:seed
 ```
+See "Note" below regarding subsequent updates to the database.
+
 ### Step 5: Run the tests
 
 ```shell
@@ -62,6 +64,13 @@ Discuss any errors with the team.
 ```shell
 $ bundle exec rails s
 ```
+
+### Notes
+1. Updating the database - updates to the development DB (after the first described above) should be performed with this command:
+```
+rake db:drop db:migrate db:seed
+```
+This is because some of the migration files actually add records to the DB.  These need to be present for the seeding to work. (that is, `rake db:reset` will _not_ work because it does not actually run the migration files, but simply reloads the DB schema from db/schema.rb).
 
 ### Troubleshooting
 
