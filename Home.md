@@ -16,6 +16,7 @@ Welcome to the MetPlus_PETS wiki!
   2. [Privacy Restrictions for Job Seekers](https://github.com/AgileVentures/MetPlus_PETS/wiki/Privacy-Requirements-for-Job-Seekers)
   3. [Email Delivery Services](https://github.com/AgileVentures/MetPlus_PETS/wiki/Email-Delivery-Services-Assessment)
   4. [User authorizations matrix](https://docs.google.com/spreadsheets/d/1XmlNwVebV3ix1wU0GgXk39mOanHviDLZdod_xdnfqpE/edit#gid=0)
+  5. [Models Diagram](https://github.com/AgileVentures/MetPlus_PETS/wiki/Model-Diagram-(Oct-22,-2016))
   5. UX/UI Design
     * [UX Review - Sep. 1, 2016](https://github.com/AgileVentures/MetPlus_PETS/wiki/UX-Review---September-1,-2016)
 9. Cruncher API
