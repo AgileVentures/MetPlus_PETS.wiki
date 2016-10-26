@@ -101,4 +101,4 @@ The agency owner (Chet) has approached Agile Ventures and requested help in buil
 | Job Developer and Case Manager | chet@metplus.org | qwerty123
 | Company Admin (Widgets Inc.) | hr@widgets.com | qwerty123
 | Company Contact (Widgets Inc.) | finance@widgets.com | qwerty123
-| Job Seeker | tom@gmail.com | qwerty123
+| Job Seeker | tomseekerpets@gmail.com | qwerty123
