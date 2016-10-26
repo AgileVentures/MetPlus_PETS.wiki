@@ -65,6 +65,9 @@ Discuss any errors with the team.
 $ bundle exec rails s
 ```
 
+### Step 7. Get access to Waffle
+We use waffle (from Github) for issues and story tracking.  To be added as a collaborator to waffle (so you can take ownership of a story, for example), please provide your Github user name to João Pereira on slack (joaopereira) and ask to be added as a collaborator.
+
 ### Notes
 1. Updating the database - updates to the development DB (after the first described above) should be performed with this command:
 ```
