@@ -37,6 +37,22 @@ else if resume_id % 5 != 0
 end
 ```
 
+### Compare a Resume with Job
+Logic:
+ * Resume ID == 1 and Job ID < 5
+
+    Return canned results
+
+    | Crunchers          | Job id 0 | Job id 1 | Job id 2 | Job id 3 | Job id 4 |
+    |--------------------|----------|----------|----------|----------|----------|
+    | ExpressionCruncher |    1.1   |   1.2    |   3.     |     4.3  |    5.    |
+    | NaiveBayesCruncher |    1.2   |   1.3    |   3.1    |     4.4  |    4.9   |
+
+ * Other values
+
+    Behaves as the live endpoint
+
+
 ## Job Operations
 
 ### Create a new job
