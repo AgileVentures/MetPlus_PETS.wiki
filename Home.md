@@ -22,3 +22,5 @@ Welcome to the MetPlus_PETS wiki!
 9. Cruncher API
   1. [Production versions 1 and 2](http://joaopapereira.github.io/MetPlus_resumeCruncher/)
   2. [Sandbox Specification (dev and test)](https://github.com/AgileVentures/MetPlus_PETS/wiki/Cruncher-Dev-Test-Sandbox)
+10. Planning
+  1. [MVP Features](https://docs.google.com/spreadsheets/d/1dusbJIViPutWYksudwO4c0q-lBY5084eQ0CKsAruiTw/edit#gid=0)
