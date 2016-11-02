@@ -57,6 +57,13 @@ $ bundle exec rake spec
 $ bundle exec rake cucumber
 ```
 
+You will need firefox 46 or below for this to run successfully. 
+- Download FF46 from [here](https://ftp.mozilla.org/pub/firefox/releases/46.0.1/linux-x86_64/en-GB/) and extract the compressed firefox to a directory of your choice
+
+- include an environment variable called `FIREFOX_BINARY_PATH` in your `.bashrc` file
+
+    `export FIREFOX_BINARY_PATH="/path/to/extracted/FF46"`
+
 Discuss any errors with the team.
 
 ### Step 6. Start the server
