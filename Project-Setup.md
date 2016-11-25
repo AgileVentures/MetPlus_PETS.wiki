@@ -65,6 +65,8 @@ Discuss any errors with the team.
 
     `export FIREFOX_BINARY_PATH="/path/to/extracted/firefox"`
 
+- When you download FF, you may have to turn off auto-updates - that is, FF may be installed by default to automatically look for - and install - updates upon starting.  You can turn this off in FF preferences - select the option "Never check for updates (not recommended: security risk)". 
+
 [This](https://www.youtube.com/watch?v=ZI87NCuyD_4&feature=youtu.be) is a video of a pair programming session focused on configuring the correct firefox version in a [Cloud9](https://c9.io) environment.
 
 ### Step 6. Start the server
