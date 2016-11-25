@@ -67,7 +67,9 @@ Discuss any errors with the team.
 
 - When you download FF, you may have to turn off auto-updates - that is, FF may be installed by default to automatically look for - and install - updates upon starting.  You can turn this off in FF preferences - select the option "Never check for updates (not recommended: security risk)".  Note also that you may have an issue with FF auto-updating its version when you start it - *before* you can turn off auto-update.  In this case, we have been able to defeat the auto-update by deleting or renaming the executable that performs the auto-update.  If you have this problem, contact the team and we will sort it out.
 
-[This](https://www.youtube.com/watch?v=ZI87NCuyD_4&feature=youtu.be) is a video of a pair programming session focused on configuring the correct firefox version in a [Cloud9](https://c9.io) environment.
+- Working in a Cloud9 environment
+  - Here are a list of [commands](https://github.com/AgileVentures/MetPlus_tracker/blob/master/C9_setup.pdf) that can be used to configure the project
+  - [This](https://www.youtube.com/watch?v=ZI87NCuyD_4&feature=youtu.be) is a video of a pair programming session focused on configuring the correct firefox version in a [Cloud9](https://c9.io) environment.
 
 ### Step 6. Start the server
 
