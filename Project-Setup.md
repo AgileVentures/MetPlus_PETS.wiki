@@ -65,7 +65,7 @@ Discuss any errors with the team.
 
     `export FIREFOX_BINARY_PATH="/path/to/extracted/firefox"`
 
-[This](https://www.youtube.com/watch?v=ZI87NCuyD_4&feature=youtu.be) is a video of a pair programming session focused on configuring the correct firefox version in a [Cloud9](https://c9.io)
+[This](https://www.youtube.com/watch?v=ZI87NCuyD_4&feature=youtu.be) is a video of a pair programming session focused on configuring the correct firefox version in a [Cloud9](https://c9.io) environment.
 
 ### Step 6. Start the server
 
