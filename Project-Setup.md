@@ -58,14 +58,14 @@ $ bundle exec rake cucumber
 ```
 Discuss any errors with the team.
 
-**NOTE REGARDING FIREFOX FOR CUCUMBER TESTS**: You will need firefox 46 or below for cucumber test that use javascript to run successfully. 
+**NOTE REGARDING FIREFOX FOR CUCUMBER TESTS**: You will need firefox version 46.x or below for cucumber tests (that use javascript) to run successfully. 
 - Download FF46.0.1 from [here](https://ftp.mozilla.org/pub/firefox/releases/46.0.1/linux-x86_64/en-GB/) and extract the compressed firefox to a directory of your choice
 
-- include an environment variable called `FIREFOX_BINARY_PATH` in your `.bashrc` file.  The environmental will point to the directory where you place the firefox executable:
+- include an environment variable called `FIREFOX_BINARY_PATH` in your `.bashrc` file.  The environmental will point to the directory where you placed the firefox executable:
 
     `export FIREFOX_BINARY_PATH="/path/to/extracted/firefox"`
 
-[This](https://www.youtube.com/watch?v=ZI87NCuyD_4&feature=youtu.be) is a video of a pari programming session focused on configuring the correct firefox version in a [Cloud9](https://c9.io)
+[This](https://www.youtube.com/watch?v=ZI87NCuyD_4&feature=youtu.be) is a video of a pair programming session focused on configuring the correct firefox version in a [Cloud9](https://c9.io)
 
 ### Step 6. Start the server
 
