@@ -64,15 +64,15 @@ The agency owner (Chet) has approached Agile Ventures and requested help in buil
   * https://github.com/AgileVentures/MetPlus_PETS/wiki/Project-Setup
 
 ## Team process
-  * Scrum meeting every weekday, 5:15 PM EST
-  * Scrum meeting Monday, Wednesday and Friday, 6:30 AM EST (oriented towards team members for whom the 5:15 PM scrum is not viable)
+  * Scrum meeting every weekday, 2:00 PM EST
+  * Scrum meeting Monday, Wednesday and Friday, 6:30 AM EST (oriented towards team members for whom the 2:00 PM scrum is not viable)
   * Slack channels
     * #metplus
     * #metplus-notify
     * #general - scrum/standup notifications
     * #standup_notifications - scrum/standup notifications
   * PP as needed (someone is stuck, needs more orientation, etc.)
-  * Client meeting every two weeks - Fridays, 5:30 PM EST
+  * Client meeting every two weeks - Saturday, 10:00 AM EST
 
 ## Recommended steps to get oriented
 1. Review [Agile Ventures project](http://www.agileventures.org/projects/metplus) pages, especially
