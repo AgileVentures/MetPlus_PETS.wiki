@@ -64,7 +64,7 @@ The agency owner (Chet) has approached Agile Ventures and requested help in buil
   * https://github.com/AgileVentures/MetPlus_PETS/wiki/Project-Setup
 
 ## Team process
-  * Scrum meeting every weekday, 2:00 PM EST
+  * Scrum meeting Monday - Thursday, 2:00 PM EST
   * Scrum meeting Monday, Wednesday and Friday, 6:30 AM EST (oriented towards team members for whom the 2:00 PM scrum is not viable)
   * Slack channels
     * #metplus
