@@ -26,7 +26,7 @@ Click to see image of Contact Page
 * Click on Edit button which will take you to the edit profile page (click here to see image)
 
 # Administrative pages
-* Adding of buttons at the top just under the heading which links to the relevant sections, now eradicates a person having to scroll down but now move easily between pages/sections
+* Adding of buttons at the top just under the heading which links to the relevant sections, this eradicates a person having to scroll down but now move easily between pages/sections
 * This layout can be used as a sample to update all other website pages throughout the system for the different administrative roles.
 
 Click to see image of Layout 1
