@@ -4,6 +4,7 @@
 * Has strong call to action to register as a Job Seeker or to register as an Employer
 
 Click to see image of Homepage Image 1
+
 Click to see image of Homepage Image 2
 
 # About Page
