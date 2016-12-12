@@ -20,6 +20,10 @@
 ---
 ![](https://github.com/AgileVentures/MetPlus_tracker/blob/master/MetPlus-Home-About-Page.png)
 ---
+
+#### Comments:
+* Reposition action buttons at both top and bottom, or to the side of page.
+
 # Contact Page
 * Form
 * _Telephone number, email address and physical address needed_
