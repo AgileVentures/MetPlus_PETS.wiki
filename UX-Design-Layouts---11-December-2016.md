@@ -11,6 +11,8 @@
 
 ![](https://github.com/AgileVentures/MetPlus_tracker/blob/master/MetPlus-Home-Page-2.png)
 
+#### Comments
+* Looks like we can drop "Home" since METPLUS brings the user to the home page.
 
 # About Page
 * Clear description about MetPlus organization
@@ -37,7 +39,7 @@
 
 ![](https://github.com/AgileVentures/MetPlus_tracker/blob/master/MetPlus-Home-PETS-Update-Profile-Page.png)
 
-### Comments:
+#### Comments:
 * Change "Update Agency Person" to "Update Your Profile" (if viewer is not agency admin, and is agency admin but editing his/her own profile)
 
 # Administrative pages
