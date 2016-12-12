@@ -3,10 +3,10 @@
 * Has clear text explaining MetPlus as an organization and offering
 * Has strong call to action to register as a Job Seeker or to register as an Employer
 
-## Homepage Design 1
+## Homepage Image 1
 ![](https://github.com/AgileVentures/MetPlus_tracker/blob/master/MetPlus-Home-Page-1.png)
 
-## Homepage Design 2
+## Homepage Image 2
 ![](https://github.com/AgileVentures/MetPlus_tracker/blob/master/MetPlus-Home-Page-2.png)
 
 # About Page
