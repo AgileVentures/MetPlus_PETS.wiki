@@ -38,7 +38,7 @@
 ![](https://github.com/AgileVentures/MetPlus_tracker/blob/master/MetPlus-Home-PETS-Update-Profile-Page.png)
 
 ### Comments:
-* Change "Update Company Person" to "Update Your Profile"
+* Change "Update Agency Person" to "Update Your Profile" (if viewer is not agency admin, and is agency admin but editing his/her own profile)
 
 # Administrative pages
 * Adding of buttons at the top just under the heading which links to the relevant sections, this eradicates a person having to scroll down but now move easily between pages/sections
