@@ -37,6 +37,8 @@
 
 ![](https://github.com/AgileVentures/MetPlus_tracker/blob/master/MetPlus-Home-PETS-Update-Profile-Page.png)
 
+### Comments:
+* Change "Update Company Person" to "Update Your Profile"
 
 # Administrative pages
 * Adding of buttons at the top just under the heading which links to the relevant sections, this eradicates a person having to scroll down but now move easily between pages/sections
@@ -46,6 +48,8 @@
 
 ![](https://github.com/AgileVentures/MetPlus_tracker/blob/master/MetPlus-Home-PETS-Administration-Page.png)
 
+#### Comments:
+* Break up "Agency and Partner Companies" into "Agency" and "Partner Companies" sub-menus.
 
 ### Layout image 1 (buttons for sub-pages):
 
