@@ -23,7 +23,7 @@
 
 # Profile Page
 * Add arrow next to name to indicate submenus
-* Has dropdown menu with option to choose My profile or log out
+* Has dropdown menu with option to choose My profile or log out (see first image under *Administrative pages* below)
 
 ## Click on *My profile* which will take you to the profile page:
 ![](https://github.com/AgileVentures/MetPlus_tracker/blob/master/MetPlus-Home-PETS-Profile-Page.png)
@@ -35,12 +35,11 @@
 * Adding of buttons at the top just under the heading which links to the relevant sections, this eradicates a person having to scroll down but now move easily between pages/sections
 * This layout can be used as a sample to update all other website pages throughout the system for the different administrative roles.
 
-## Layout option 1 (current UI):
+### Layout image 1 (pull-down menus):
 ![](https://github.com/AgileVentures/MetPlus_tracker/blob/master/MetPlus-Home-PETS-Administration-Page.png)
 
-## Alternative layout (button for each section)
-### Example 1:
+### Layout image 1 (buttons for sub-pages):
 ![](https://github.com/AgileVentures/MetPlus_tracker/blob/master/MetPlus-Home-PETS-Administration-Skills-Page.png)
 
-### Example 2:
+### Layout image 1 (buttons for sub-pages):
 ![](https://github.com/AgileVentures/MetPlus_tracker/blob/master/MetPlus-Home-PETS-Administration-Specialities-Page.png)
