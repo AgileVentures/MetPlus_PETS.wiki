@@ -61,7 +61,7 @@ Discuss any errors with the team.
 **NOTE REGARDING FIREFOX FOR CUCUMBER TESTS**: You will need firefox version 46.x or below for cucumber tests (that use javascript) to run successfully. 
 - Download FF46.0.1 from [here](https://ftp.mozilla.org/pub/firefox/releases/46.0.1/linux-x86_64/en-GB/) and extract the compressed firefox to a directory of your choice
 
-- include an environment variable called `FIREFOX_BINARY_PATH` in your `.bashrc` file.  The environmental will point to the directory where you placed the firefox executable:
+- include an environment variable called `FIREFOX_BINARY_PATH` in your `.bashrc` file.  The environmental is the absolute path to the firefox executable:
 
     `export FIREFOX_BINARY_PATH="/path/to/extracted/firefox"`
 
