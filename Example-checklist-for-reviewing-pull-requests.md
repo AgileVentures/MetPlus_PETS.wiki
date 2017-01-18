@@ -1,4 +1,4 @@
-- [ ] Read waffle story and all comments
+- [ ] Read waffle story and all comments (also any related stories)
 - [ ] Pull branch and stand up the app
 - [ ] Exercise the changed code in the UI
 - [ ] Run all rspec tests with external services blocked
