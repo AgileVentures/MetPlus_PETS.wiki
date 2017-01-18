@@ -8,6 +8,21 @@
   - Consistency of style
   - Code that convoluted, unclear
   - Code that needs a comment in order to prevent misunderstanding of the developer's intent, or that relies on contextual matters that are outside the scope of the code in the PR
+  - Method return values should be explained in a comment if not fairly obvious. For example, this comments explains the return value of a method that would require significant code review to understand otherwise:
+  ```
+   def self.match_jobs(resume_id)
+      # If match exists, returns an array of job matches.  Each match
+      # is represented as an array with 2 values - the first value is
+      # the job ID, and the second the match score (a float, with
+      # one digit to right of decimal point).
+      # Otherwise returns nil(in case of resume not found)
+
+      # The array is sorted by score (descending)
+
+      # Example return value:
+      # [ [8, 4.7], [5, 3.3], [3, 2.1] ]
+      # Job (ID) 8 matched resume with a score of 4.7, job 5 with 3.3, etc.
+  ```
   - Code that would be better if refactored, e.g. into a helper method
   - Code that is unneeded because there is a utility/helper method available
 - [ ] Confirm sufficient acceptance test coverage
