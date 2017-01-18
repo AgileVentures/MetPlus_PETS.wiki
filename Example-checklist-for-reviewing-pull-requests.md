@@ -7,7 +7,7 @@
 - [ ] Review code changes *in context* - in your editor; look for:
   - Consistency of style
   - Code that convoluted, unclear
-  - Code that needs a comment in order to prevent misunderstanding of the developer's intent, or that relies on contextual matters that are outside the scope of the code in the PR
+  - Code that needs a comment 1) in order to prevent misunderstanding of the developer's intent, or 2) that implements business rule logic that is not obvious nor necessarily known by all developers.
   - Method return values should be explained in a comment if not fairly obvious. For example, this comments explains the return value of a method that would require significant code review to understand otherwise:
   ```
    def self.match_jobs(resume_id)
