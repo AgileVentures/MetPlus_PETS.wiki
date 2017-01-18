@@ -1,5 +1,5 @@
 - [ ] Read waffle story and all comments (also any related stories)
-- [ ] Pull branch and stand up the app
+- [ ] Pull branch and start the rails server against that branch
 - [ ] Exercise the changed code in the UI
 - [ ] Run all rspec tests with external services blocked
   - In ```spec/spec_helper.rb```, line 34 - comment out this statement: ```WebMock.allow_net_connect!```
