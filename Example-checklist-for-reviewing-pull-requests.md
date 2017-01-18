@@ -2,7 +2,7 @@
 - [ ] Pull branch and start the rails server against that branch
 - [ ] Exercise the changed code in the UI
 - [ ] Run all rspec tests with external services blocked (all rspec tests should use stubs and not connect to external services)
-  - In ```spec/spec_helper.rb```, line 34 - comment out this statement: ```WebMock.allow_net_connect!```
+  - In ```spec/spec_helper.rb```, comment out this statement: ```WebMock.allow_net_connect!```
 - [ ] Review code changes in github
 - [ ] Review code changes *in context* - in your editor; look for:
   - Consistency of style
