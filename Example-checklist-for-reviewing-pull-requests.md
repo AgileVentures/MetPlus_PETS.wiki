@@ -1,0 +1,14 @@
+- [ ] Read waffle story and all comments
+- [ ] Pull branch and stand up the app
+- [ ] Exercise the changed code in the UI
+- [ ] Run all rspec tests with external services blocked
+  - In ```spec/spec_helper.rb```, line 34 - comment out this statement: ```WebMock.allow_net_connect!```
+- [ ] Review code changes in github
+- [ ] Review code changes *in context* - in your editor; look for:
+  - Consistency of style
+  - Code that convoluted, unclear
+  - Code that needs a comment in order to prevent misunderstanding of the developer's intent, or that relies on contextual matters that are outside the scope of the code in the PR
+  - Code that would be better if refactored, e.g. into a helper method
+  - Code that is unneeded because there is a utility/helper method available
+- [ ] Confirm sufficient acceptance test coverage
+- [ ] Confirm sufficient rspec test coverage
