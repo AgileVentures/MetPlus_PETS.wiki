@@ -8,7 +8,7 @@
   - Consistency of style
   - Code that convoluted, unclear
   - Code that needs a comment 1) in order to prevent misunderstanding of the developer's intent, or 2) that implements business rule logic that is not obvious nor necessarily known by all developers.
-  - Method return values should be explained in a comment if not fairly obvious. For example, this comments explains the return value of a method that would require significant code review to understand otherwise:
+  - Method return values should be explained in a comment if not fairly obvious. For example, this comment explains the return value of a method that would require significant code review to understand otherwise:
   ```
    def self.match_jobs(resume_id)
       # If match exists, returns an array of job matches.  Each match
