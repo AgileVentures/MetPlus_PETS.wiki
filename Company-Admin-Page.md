@@ -1,1 +1,11 @@
-UX design for Company Admin page
+## UX design for Company Admin page
+### View: All \<company\> Jobs
+![](https://github.com/AgileVentures/MetPlus_tracker/blob/master/MetPlus-Company-Admin-1.png)
+
+<hr>
+### View: All \<company\> people who are users in PETS
+![](https://github.com/AgileVentures/MetPlus_tracker/blob/master/MetPlus-Company-Admin-2.png)
+
+<hr>
+### View: Company Information
+![](https://github.com/AgileVentures/MetPlus_tracker/blob/master/MetPlus-Company-Admin-3.png)
