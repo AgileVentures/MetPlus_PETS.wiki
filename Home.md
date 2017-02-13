@@ -23,7 +23,7 @@ Welcome to the MetPlus_PETS wiki!
     * [UX Layouts 11-December-2016 (Lara)](https://github.com/AgileVentures/MetPlus_PETS/wiki/UX-Design-Layouts---11-December-2016)
       - [Info for "About Us" page](https://github.com/AgileVentures/MetPlus_PETS/wiki/Info-from-client-for-%22About-Us%22-page)
       - [Info for "Home" page](https://github.com/AgileVentures/MetPlus_PETS/wiki/Information-for-Home-Page)
-    * [UX for pages once logged in as:]
+    * UX for pages once logged in as:
       - [Agency Admin]
       - [Job Developer]
       - [Case Manager]
