@@ -30,7 +30,7 @@ Welcome to the MetPlus_PETS wiki!
       - [Job Developer and Case Manager](https://github.com/AgileVentures/MetPlus_PETS/wiki/Job-Developer-and-Case-Manager)
       - [Company Admin](https://github.com/AgileVentures/MetPlus_PETS/wiki/Company-Admin-Page)
       - [Company Contact](https://github.com/AgileVentures/MetPlus_PETS/wiki/Company-Contact-Page)
-      - [Job Seeker]
+      - [Job Seeker](https://github.com/AgileVentures/MetPlus_PETS/wiki/Job-Seeker-Page)
 
 9. Cruncher API
   1. [Production versions 1 and 2](http://joaopapereira.github.io/MetPlus_resumeCruncher/)
