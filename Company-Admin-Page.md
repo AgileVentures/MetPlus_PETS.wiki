@@ -6,7 +6,7 @@
 ### View: All \<company\> people who are users in PETS
 ![](https://github.com/AgileVentures/MetPlus_tracker/blob/master/MetPlus-Company-Admin-2.png)
 <hr>
-**COMMENTS** The button should be labeled "All Widgets, Inc. PETS Users"
+**COMMENTS** - The button should be labeled "All Widgets, Inc. PETS Users"
 <hr>
 
 ### View: Company Information
