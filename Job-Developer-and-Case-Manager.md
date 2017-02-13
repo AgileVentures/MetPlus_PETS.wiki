@@ -6,7 +6,7 @@
 ![](https://github.com/AgileVentures/MetPlus_tracker/blob/master/MetPlus-JD-and-CM-2.png)
 <hr>
 ### View: Job Seekers without a Job Developer
-![](https://github.com/AgileVentures/MetPlus_tracker/blob/master/MetPlus-JD-and-CM-2.png)
+![](https://github.com/AgileVentures/MetPlus_tracker/blob/master/MetPlus-JD-and-CM-3.png)
 <hr>
 ### View: Job Seekers without a Case Manager
 ![](https://github.com/AgileVentures/MetPlus_tracker/blob/master/MetPlus-JD-and-CM-4.png)
