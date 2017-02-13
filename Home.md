@@ -26,7 +26,7 @@ Welcome to the MetPlus_PETS wiki!
     * UX for pages once logged in as:
       - [Agency Admin](https://github.com/AgileVentures/MetPlus_PETS/wiki/Agency-Admin-Page)
       - [Job Developer](https://github.com/AgileVentures/MetPlus_PETS/wiki/Job-Developer-Page)
-      - [Case Manager]
+      - [Case Manager](https://github.com/AgileVentures/MetPlus_PETS/wiki/Case-Manager-Page)
       - [Job Developer and Case Manager]
       - [Company Admin]
       - [Company Contact]
