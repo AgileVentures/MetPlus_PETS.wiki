@@ -53,7 +53,7 @@ See "Note" below regarding subsequent updates to the database.
 ### Step 5: Run the tests
 
 ```shell
-$ bundle exec rake rspec
+$ bundle exec rspec
 $ bundle exec rake cucumber
 ```
 Discuss any errors with the team.
