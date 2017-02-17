@@ -10,5 +10,3 @@
 ### View: Your Information
 ![](https://github.com/AgileVentures/MetPlus_tracker/blob/master/MetPlus-Job-Seeker-3.png)
 <hr>
-**COMMENTS** - This information is actually the user's profile info - please change button label to "Your Profile".
-<hr>
