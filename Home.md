@@ -17,8 +17,9 @@ Welcome to the MetPlus_PETS wiki!
   2. [Privacy Restrictions for Job Seekers](https://github.com/AgileVentures/MetPlus_PETS/wiki/Privacy-Requirements-for-Job-Seekers)
   3. [Email Delivery Services](https://github.com/AgileVentures/MetPlus_PETS/wiki/Email-Delivery-Services-Assessment)
   4. [User authorizations matrix](https://docs.google.com/spreadsheets/d/1XmlNwVebV3ix1wU0GgXk39mOanHviDLZdod_xdnfqpE/edit#gid=0)
-  5. [Models Diagram](https://github.com/AgileVentures/MetPlus_PETS/wiki/Model-Diagram-(Oct-22,-2016))
-  5. UX/UI Design
+  5. [User types and roles]
+  6. [Models Diagram](https://github.com/AgileVentures/MetPlus_PETS/wiki/Model-Diagram-(Oct-22,-2016))
+  7. UX/UI Design
     * [UX Review - Sep. 1, 2016](https://github.com/AgileVentures/MetPlus_PETS/wiki/UX-Review---September-1,-2016)
     * [UX Layouts 11-December-2016 (Lara)](https://github.com/AgileVentures/MetPlus_PETS/wiki/UX-Design-Layouts---11-December-2016)
       - [Info for "About Us" page](https://github.com/AgileVentures/MetPlus_PETS/wiki/Info-from-client-for-%22About-Us%22-page)
@@ -35,5 +36,6 @@ Welcome to the MetPlus_PETS wiki!
 9. Cruncher API
   1. [Production versions 1 and 2](http://joaopapereira.github.io/MetPlus_resumeCruncher/)
   2. [Sandbox Specification (dev and test)](https://github.com/AgileVentures/MetPlus_PETS/wiki/Cruncher-Dev-Test-Sandbox)
+
 10. Planning
   1. [MVP Features](https://docs.google.com/spreadsheets/d/1dusbJIViPutWYksudwO4c0q-lBY5084eQ0CKsAruiTw/edit#gid=0)
