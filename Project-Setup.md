@@ -3,7 +3,7 @@
 ### Project Requirements
 - [GitHub Account](https://github.com)
 - Git
-- Ruby v2.2.2
+- Ruby v2.3.3
 - Rails 4.2.3
 
 ### Step 1: Fork the repository
