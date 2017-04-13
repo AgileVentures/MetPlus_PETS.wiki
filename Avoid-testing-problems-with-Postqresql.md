@@ -23,7 +23,7 @@ However, the `dependent:destroy` modifier for JobSeeker will result in an attemp
 
 _This will succeed in sqlite3, but will (correctly) fail in postgresql._ 
 
-This code will actually work fine with sqlite3, even though it shouldn't.  
+This was the source of some problems with postgresql in production.  
 
 ### Do not assume any specific ordering when fetching unordered collections.
 
