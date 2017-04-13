@@ -94,7 +94,7 @@ expect(results['results'])
 
 ### Order collections in your code if required for test purposes
 
-Generally we don't want to write code that is tailored to ease of testing.  However, is certain circumstances this might be viable if the cost is not great and it makes for cleaner and straight-forward test statements.
+Generally we don't want to write code that is tailored to ease of testing.  However, in certain circumstances this might be viable if the cost is not great and it makes for cleaner and straight-forward test statements.
 
 For instance, this test code assumes a certain ordering for the method parameter `notify_list`:
 
