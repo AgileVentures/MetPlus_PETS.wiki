@@ -13,6 +13,18 @@ class Resume < ActiveRecord::Base
   belongs_to :job_seeker
 ```
 
+Assume the migration feel that creates the `resumes` table contains this:
+```
+t.references :job_seeker, index: true, foreign_key: true
+```
+This imposes a "foreign key constraint" on the resumes table - in effect, it will (or should) not allow a record to be deleted if the corresponding record for the foreign key exists (in other words, a resume record cannot be deleted if the owning job seeker record still exists).
+
+However, the `dependent:destroy` modifier for JobSeeker will result in an attempt to destroy the corresponding resume records when an attempt to destroy the JobSeeker record occurs.
+
+_This will succeed in sqlite3, but will (correctly) fail in postgresql._ 
+
+This code will actually work fine with sqlite3, even though it shouldn't.  
+
 ### Do not assume any specific ordering when fetching unordered collections.
 
 sqlite3 seems to provide unordered records in a specific order (ascending ID) every time, whereas postgresql does not (Rails does not guarantee any specific order when fetching unordered collections of records).
