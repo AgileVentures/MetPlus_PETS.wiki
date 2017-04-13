@@ -1,10 +1,11 @@
 This is an overview of "lessons learned" when we converted our dev and test DB from sqlite3 to postgresql (April, 2017).  These provide lessons in how to avoid certain problems when testing against postgresql.  These problems arose, generally, from the 1) sqlite3 does not impose some DB constraints, and 
 
-1. Do not assume any specific ordering when fetching unordered collections.
+### Do not assume any specific ordering when fetching unordered collections.
 
-   sqlite3 seems to provide unordered records in a specific order (ascending ID) every time, whereas postgresql does not (Rails does not guarantee any specific order when fetching unordered collections of records).
+sqlite3 seems to provide unordered records in a specific order (ascending ID) every time, whereas postgresql does not (Rails does not guarantee any specific order when fetching unordered collections of records).
 
-   For instance, this code tests that job seekers assigned to a job developer are assigned to an instance variable in the controller action:
+For instance, this code tests that job seekers assigned to a job developer are assigned to an instance variable in the controller action:
+
 ```
 it 'assigns job seekers to the job developer' do
   patch :update, id: jd_person, agency_person: person_hash
@@ -12,9 +13,11 @@ it 'assigns job seekers to the job developer' do
     .to eq [job_seeker.id, adam.id]
 end
 ```
+
 The action is not fetching the records in any order, yet the test assumes a fixed ordering every time.
 
 Instead, this test the same assignment but does not assume any ordering in the fetched records:
+
 ```
 it 'assigns job seekers to the job developer' do
   patch :update, id: jd_person, agency_person: person_hash
@@ -23,4 +26,19 @@ it 'assigns job seekers to the job developer' do
 end
 ```
 
- 
+### Order collections in your code if required for test purposes
+
+Generally we don't want to write code that is tailored to ease of testing.  However, is certain circumstances this might be viable if the cost is not great and it makes for cleaner and straight-forward test statements.
+
+For instance, this test code assumes a certain ordering for the method parameter `notify_list`:
+
+```
+expect(Pusher).to have_received(:trigger)
+  .with('pusher_control',
+        'job_posted',
+        job_id:    job.id,
+        job_title: job.title,
+        company_name: company.name,
+        notify_list: [job_developer.user.id, job_developer1.user.id])
+```
+
