@@ -45,7 +45,7 @@ expect(Pusher).to have_received(:trigger)
 In the code that actually calls the tested method, the collection is sorted:
 
 ```
-jd_ids    = job_developers.map { |jd| jd.user.id }.sort   # sort for test purposes
+jd_ids = job_developers.map { |jd| jd.user.id }.sort   # sort for test purposes
 ```
 
 Note the comment in the code - this is important because a reader may not understand why the collection is being sorted.
