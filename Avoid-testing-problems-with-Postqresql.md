@@ -1,4 +1,4 @@
-This is an overview of "lessons learned" when we converted our dev and test DB from sqlite3 to postgresql (April, 2017).  These provide lessons in how to avoid certain problems when testing against postgresql.  These problems arose, generally, from the 1) sqlite3 does not impose some DB constraints, and 
+This is an overview of "lessons learned" when we converted our dev and test DB from sqlite3 to postgresql (April, 2017).  These provide lessons in how to avoid certain problems when testing against postgresql.  These problems arose, generally, from the fact that sqlite3 - not being a robust DB - lets is get away with sloppy testing practices that postgresql does not. 
 
 ### Do not assume any specific ordering when fetching unordered collections.
 
