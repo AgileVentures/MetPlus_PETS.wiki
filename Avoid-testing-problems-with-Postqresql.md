@@ -23,7 +23,13 @@ However, the `dependent:destroy` modifier for JobSeeker will result in an attemp
 
 _This will succeed in sqlite3, but will (correctly) fail in postgresql._ 
 
-This was the source of some problems with postgresql in production.  
+This was the source of some problems with postgresql in production.
+
+*NOTE*: For testing purposes you may want to destroy a parent object _without_ also destroying an associated (owned) object (of course this is rare and may indicate an unneeded test - but for the sake of argument lets assume this).  In this case, use `delete` instead of `destroy` on the parent object, that is:
+
+```
+job_seeker.delete # use 'delete' to prevent destroying associated objects
+```
 
 ### Do not assume any specific ordering when fetching unordered collections.
 
