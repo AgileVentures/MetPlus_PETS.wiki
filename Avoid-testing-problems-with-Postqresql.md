@@ -4,4 +4,23 @@ This is an overview of "lessons learned" when we converted our dev and test DB f
 
    sqlite3 seems to provide unordered records in a specific order (ascending ID) every time, whereas postgresql does not (Rails does not guarantee any specific order when fetching unordered collections of records).
 
+   For instance, this code tests that job seekers assigned to a job developer are assigned to an instance variable in the controller action:
+```
+it 'assigns job seekers to the job developer' do
+  patch :update, id: jd_person, agency_person: person_hash
+  expect(assigns(:agency_person).as_jd_job_seeker_ids)
+    .to eq [job_seeker.id, adam.id]
+end
+```
+The action is not fetching the records in any order, yet the test assumes a fixed ordering every time.
+
+Instead, this test the same assignment but does not assume any ordering in the fetched records:
+```
+it 'assigns job seekers to the job developer' do
+  patch :update, id: jd_person, agency_person: person_hash
+  expect(assigns(:agency_person).as_jd_job_seeker_ids)
+    .to contain_exactly(job_seeker.id, adam.id)
+end
+```
+
  
