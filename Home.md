@@ -12,7 +12,7 @@ Welcome to the MetPlus_PETS wiki!
     1. [Add Paginated Collection to a View](https://github.com/AgileVentures/MetPlus_PETS/wiki/Add-Paginated-Collection-to-a-View)
     2. [Add an event, notification(s), and associated task(s)](https://github.com/AgileVentures/MetPlus_PETS/wiki/Add-an-event,-notification(s),-and-task(s))
     3. [Example checklist for PR reviews](https://github.com/AgileVentures/MetPlus_PETS/wiki/Example-checklist-for-reviewing-pull-requests)
-    4. [Avoid testing problems with Postqresql](https://github.com/AgileVentures/MetPlus_PETS/wiki/Avoid-testing-problems-with-Postqresql)
+    4. [Avoid testing problems with Postqresql](https://github.com/AgileVentures/MetPlus_PETS/wiki/Avoid-testing-(and-production)-problems-with-Postqresql)
 8. Design Considerations
     1. [Validating Phone Numbers](https://github.com/AgileVentures/MetPlus_PETS/wiki/Validating-Phone-(and-fax)-Numbers)
     2. [Privacy Restrictions for Job Seekers](https://github.com/AgileVentures/MetPlus_PETS/wiki/Privacy-Requirements-for-Job-Seekers)
