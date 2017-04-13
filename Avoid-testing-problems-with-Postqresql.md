@@ -60,6 +60,7 @@ end
 Here is another example using a JSON structure:
 
 #### Do not do this:
+
 ```
 expect(JSON.parse(subject.body))
   .to eq('results' =>
@@ -77,6 +78,7 @@ expect(JSON.parse(subject.body))
 
 #### Do this instead:
 
+```
 results = JSON.parse(subject.body)
 expect(results).to include('results')
 expect(results['results'])
@@ -88,6 +90,7 @@ expect(results['results'])
                 'text' => @jd3.full_name },
               'id' => @jd4.id,
               'text' => @jd4.full_name)
+```
 
 ### Order collections in your code if required for test purposes
 
