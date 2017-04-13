@@ -42,3 +42,10 @@ expect(Pusher).to have_received(:trigger)
         notify_list: [job_developer.user.id, job_developer1.user.id])
 ```
 
+In the code that actually calls the tested method, the collection is sorted:
+
+```
+jd_ids    = job_developers.map { |jd| jd.user.id }.sort   # sort for test purposes
+```
+
+Note the comment in the code - this is important because a reader may not understand why the collection is being sorted.
