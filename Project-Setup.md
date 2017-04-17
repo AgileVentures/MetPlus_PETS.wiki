@@ -84,7 +84,7 @@ $ bundle exec rails s
 ```
 $ bundle exec rake jobs:work
 ```
-(we use 
+(we use delayed_job gem for processing certain actions asynchronously - such as sending emails.  This process scans the associated DB table for jobs periodically and processes those jobs)
 
 ### Step 8. Get access to Waffle
 We use waffle (from Github) for issues and story tracking.  To be added as a collaborator to waffle (so you can take ownership of a story, for example), please provide your Github user name to João Pereira on slack (joaopereira) and ask to be added as a collaborator.
