@@ -9,7 +9,7 @@
 ## Pricing Criteria
 
 | **Criteria** | **[Mailgun](http://www.mailgun.com)** | **[Sendgrid](https://sendgrid.com)** | **[Postmark](https://postmarkapp.com)** |
-| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- |
 | Free emails | 10,000/mo | 12,000/mo | First 25,000 |
 | Credit Card (CC) required | No | No | No |
 | Next tier | 500,000 emails; $0.00050/email | 40,000 emails; $9.95/mo | $1.50 /thousand emails |
