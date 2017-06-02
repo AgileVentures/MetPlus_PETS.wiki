@@ -13,7 +13,7 @@ class Resume < ActiveRecord::Base
   belongs_to :job_seeker
 ```
 
-Assume the migration feel that creates the `resumes` table contains this:
+Assume the migration file that creates the `resumes` table contains this:
 ```
 t.references :job_seeker, index: true, foreign_key: true
 ```
