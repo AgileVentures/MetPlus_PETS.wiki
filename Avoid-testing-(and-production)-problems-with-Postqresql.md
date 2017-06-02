@@ -47,7 +47,7 @@ end
 
 The action is not fetching the records in any order, yet the test assumes a fixed ordering every time.
 
-Instead, this test the same assignment but does not assume any ordering in the fetched records:
+Instead, this test for the same assignment but does not assume any ordering in the fetched records:
 
 ```
 it 'assigns job seekers to the job developer' do
