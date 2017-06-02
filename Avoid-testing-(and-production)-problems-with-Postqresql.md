@@ -1,4 +1,4 @@
-This is an overview of "lessons learned" when we converted our dev and test DB from sqlite3 to postgresql (April, 2017).  These provide lessons in how to avoid certain problems when testing against postgresql.  These problems arose, generally, from the fact that sqlite3 - not being a robust DB - lets is get away with sloppy testing practices that postgresql does not. 
+This is an overview of "lessons learned" when we converted our dev and test DB from sqlite3 to postgresql (April, 2017).  These provide lessons in how to avoid certain problems when testing against postgresql.  These problems arose, generally, from the fact that sqlite3 - not being a robust DB - lets us get away with sloppy testing practices that postgresql does not. 
 
 ### Do not index foreign keys (for `belongs_to` association) if the other side of the association uses `dependent: destroy`
 
