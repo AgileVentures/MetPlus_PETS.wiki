@@ -108,7 +108,7 @@ This includes responding to pagination link invocations as well as selecting num
 ```
 search_params, @items_count, items_per_page = process_pagination_params('searched_jobs')
 
- ....
+ .... (some processing unique to this search feature) ....
 
 @query = Job.ransack(search_params) # For form display of entered values
 
