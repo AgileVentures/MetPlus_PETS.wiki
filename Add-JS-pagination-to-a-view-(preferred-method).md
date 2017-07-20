@@ -18,30 +18,39 @@ Reference material for this includes:
 
 ### Step 1: Modify the table view
 
-The example code used here can be seen in its entirety at ```app/views/companies/_companies_list.html.haml```
-#### Add standard pagination helpers to the table
+The example code used here can be seen at ```app/views/jobs/_search_job_list.html.haml```
+#### Add sort pagination helpers to the table header elements
 
 ```will_paginate``` has built-in support for sorting by column -  make sure you leverage that.  For example:
 
 ```
-#companies_list
+#searched-job-list
   %table.table.table-hover
     %thead
-      %th
-          = t('activerecord.models.business_category.one')
+      %tr
         %th
-          = sort_link(@search_params, :name,
-                      t('activerecord.attributes.company.name'), {},
-                      { class: 'companies_pagination', remote: true })
+          = sort_link(@query, :title, {}, { class: 'searched_jobs_pagination',
+                                            remote: true })
         %th
-          = sort_link(@search_params, :addresses_region_name,
-                      t('activerecord.attributes.address.region'), {},
-                      { class: 'companies_pagination', remote: true })
+          = sort_link(@query, :description, {}, { class: 'searched_jobs_pagination',
+                                                  remote: true })
         %th
-          = sort_link(@search_params, :addresses_kommun_id,
-                      t('activerecord.attributes.address.kommun'), {},
-                      { class: 'companies_pagination', remote: true })
+          = sort_link(@query, :company_name, 'Company', {},
+                      { class: 'searched_jobs_pagination', remote: true })
+        %th
+          = sort_link(@query, :shift, {}, { class: 'searched_jobs_pagination',
+                                            remote: true })
+        %th
+          = sort_link(@query, :address_state, {}, { class: 'searched_jobs_pagination',
+                                                    remote: true })
+        %th
+          = sort_link(@query, :address_city, {}, { class: 'searched_jobs_pagination',
+                                                   remote: true })
+        %th
+          = sort_link(@query, :status, {}, { class: 'searched_jobs_pagination',
+                                             remote: true })
 ```
+
 Note that the last hash argument to sort_link is explained [here](https://github.com/activerecord-hackery/ransack/issues/124).
 
 #### Embed the table in a div with an ID
