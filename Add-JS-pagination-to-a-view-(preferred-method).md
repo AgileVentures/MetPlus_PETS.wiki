@@ -54,18 +54,18 @@ The example code used here can be seen at ```app/views/jobs/_search_job_list.htm
 Note that the last hash argument to sort_link is explained [here](https://github.com/activerecord-hackery/ransack/issues/124).
 
 #### Embed the table in a div with an ID
-In the code snippet above the table is contained in a div with ID == #companies_list.
+In the code snippet above the table is contained in a div with ID == #searched-job-list.
 
-We will use that ID later in order to replace the div with a new pagination page.
+We will use that ID later, in a javascript callback function, in order to replace the div with a new pagination page.
 
-#### Render the "application/pagination_footer" partial
+#### Render the "shared/pagination_footer" partial below the table:
 
 ```
-= render partial: 'application/paginate_footer',
-           locals: { entities: @companies,
-                     paginate_class: 'companies_pagination',
+= render partial: 'shared/paginate_footer',
+           locals: { entities: @jobs,
+                     paginate_class: 'searched_jobs_pagination',
                      items_count: @items_count,
-                     url: companies_path }
+                     url: jobs_path }
 ```
 
 ##### Aside: Pagination Footer Explained
