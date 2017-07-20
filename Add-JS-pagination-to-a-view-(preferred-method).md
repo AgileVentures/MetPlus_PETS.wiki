@@ -137,15 +137,14 @@ The first line above uses a shared helper method (actually, a controller concern
 The last line in the code above references the partial (```searched_job_list```) that contains the paginated table.  The updated content on the view with be rendered and returned as a response to an XHR request.
 
 ### Step 3: Add JS to handle the pagination refresh
-In ```applications.js```, add a callback function that looks like this (modified appropriately, of course):
+
+In ```pagination.js```, add a callback function (in the DOM-ready function at the bottom of the file) that looks like this (modified appropriately, of course):
 ```
-$('body').on('ajax:success', '.companies_pagination', function (e, data) {
-      $('#companies_list').html(data);
-      // In case there is tooltip(s) in rendered element(s):
-      $('[data-toggle="tooltip"]').tooltip();
-});
+$('body').on('ajax:success', '.searched_jobs_pagination', function (e, data) {
+      $('#searched-job-list').html(data);
+    });
 ```
-Here, we are adding a callback function for all elements on the page that have class ```.companies_pagination```.  As we saw above, that is the class we gave to the pagination links ("Next", "Previous", etc.).
+Here, we are adding a callback function for all elements on the page that have class ```.searched_jobs_pagination```.  As we saw above, that is the class we gave to the pagination links ("Next", "Previous", etc.).
 
 The callback fires when an XHR request, initiated by the user clicking on one of the links, completes successfully.  This happens when the controller renders the updated DOM elements from the controller action above.
 
