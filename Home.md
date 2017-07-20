@@ -10,10 +10,10 @@ Welcome to the MetPlus_PETS wiki!
     2. [Resolving Pull Request merge conflicts](https://github.com/AgileVentures/MetPlus_PETS/wiki/Resolving-Pull-Request-merge-conflicts)
 7. How-to's
     1. [Add Paginated Collection to a View (preferred approach)](https://github.com/AgileVentures/MetPlus_PETS/wiki/Add-JS-pagination-to-a-view-(preferred-method)
-    1. [Add Paginated Collection to a View (deprecated approach)](https://github.com/AgileVentures/MetPlus_PETS/wiki/Add-Paginated-Collection-to-a-View)
-    2. [Add an event, notification(s), and associated task(s)](https://github.com/AgileVentures/MetPlus_PETS/wiki/Add-an-event,-notification(s),-and-task(s))
-    3. [Example checklist for PR reviews](https://github.com/AgileVentures/MetPlus_PETS/wiki/Example-checklist-for-reviewing-pull-requests)
-    4. [Avoid testing problems with Postqresql](https://github.com/AgileVentures/MetPlus_PETS/wiki/Avoid-testing-(and-production)-problems-with-Postqresql)
+    2. [Add Paginated Collection to a View (deprecated approach)](https://github.com/AgileVentures/MetPlus_PETS/wiki/Add-Paginated-Collection-to-a-View)
+    3. [Add an event, notification(s), and associated task(s)](https://github.com/AgileVentures/MetPlus_PETS/wiki/Add-an-event,-notification(s),-and-task(s))
+    4. [Example checklist for PR reviews](https://github.com/AgileVentures/MetPlus_PETS/wiki/Example-checklist-for-reviewing-pull-requests)
+    5. [Avoid testing problems with Postqresql](https://github.com/AgileVentures/MetPlus_PETS/wiki/Avoid-testing-(and-production)-problems-with-Postqresql)
 8. Design Considerations
     1. [Validating Phone Numbers](https://github.com/AgileVentures/MetPlus_PETS/wiki/Validating-Phone-(and-fax)-Numbers)
     2. [Privacy Restrictions for Job Seekers](https://github.com/AgileVentures/MetPlus_PETS/wiki/Privacy-Requirements-for-Job-Seekers)
