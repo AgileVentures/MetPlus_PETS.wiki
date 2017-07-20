@@ -9,7 +9,7 @@ Welcome to the MetPlus_PETS wiki!
     1. [Developing a Feature](https://github.com/AgileVentures/MetPlus_PETS/wiki/Developing-a-feature-(or-bug,-chore))
     2. [Resolving Pull Request merge conflicts](https://github.com/AgileVentures/MetPlus_PETS/wiki/Resolving-Pull-Request-merge-conflicts)
 7. How-to's
-    1. [Add Paginated Collection to a View (preferred approach)](https://github.com/AgileVentures/MetPlus_PETS/wiki/Add-JS-pagination-to-a-view-(preferred-method)
+    1. [Add Paginated Collection to a View (preferred approach)](https://github.com/AgileVentures/MetPlus_PETS/wiki/Add-JS-pagination-to-a-view-(preferred-method))
     2. [Add Paginated Collection to a View (deprecated approach)](https://github.com/AgileVentures/MetPlus_PETS/wiki/Add-Paginated-Collection-to-a-View)
     3. [Add an event, notification(s), and associated task(s)](https://github.com/AgileVentures/MetPlus_PETS/wiki/Add-an-event,-notification(s),-and-task(s))
     4. [Example checklist for PR reviews](https://github.com/AgileVentures/MetPlus_PETS/wiki/Example-checklist-for-reviewing-pull-requests)
