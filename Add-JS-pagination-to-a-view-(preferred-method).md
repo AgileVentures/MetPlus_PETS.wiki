@@ -74,22 +74,20 @@ The footer looks like this:
 ```
 .row.center-aligned-container
 
-  .col-sm-8.col-sm-offset-2{style: 'text-align: center;'}
+  .col-sm-8.col-sm-offset-2{ style: 'text-align: center;' }
     = will_paginate entities,
                     renderer: BootstrapPagination::Rails,
                     link_options: { 'data-remote': true,
                                     class: paginate_class }
 
-  .col-sm-2{style: 'text-align: right;'}
-    - # override min-width from 'custom.css' - too wide
+  .col-sm-2{ style: 'text-align: right;' }
     = select_tag(:items_count, paginate_count_options(items_count),
                  data: { remote: true,
                          url: url },
-                 style: 'min-width: 50px;',
                  class: paginate_class )
 
-    %span.glyphicon.glyphicon-info-sign{ title: "#{t('items_per_page_tooltip')}",
-                                       data: {toggle: 'tooltip'} }
+    %span.glyphicon.glyphicon-info-sign{ title: 'Select number of items per page',
+                                         data: {toggle: 'tooltip'} }
 ```
 In the code above, we are:
 
