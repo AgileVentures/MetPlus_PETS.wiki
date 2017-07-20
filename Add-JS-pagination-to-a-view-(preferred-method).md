@@ -118,9 +118,8 @@ search_params, @items_count, items_per_page = process_pagination_params('searche
                 .page(params[:page]).per_page(items_per_page)
 
 render partial: 'searched_job_list' if request.xhr?
-
-
 ```
+Note that in the above code we are using a restuctured version of the query parameters in the variable ```q_params```.  
 #### Include this helper (concern) module at the top of the controller file:
 
 ```
