@@ -110,23 +110,15 @@ search_params, @items_count, items_per_page = process_pagination_params('searche
 
  ....
 
-action_params, @items_count, items_per_page = process_pagination_params('company')
+@query = Job.ransack(search_params) # For form display of entered values
 
-@search_params = Company.ransack(action_params)
+@jobs  = Job.ransack(q_params).result
+                .includes(:company)
+                .includes(:address)
+                .page(params[:page]).per_page(items_per_page)
 
-@all_companies =  @search_params.result(distinct: true)
-                          .complete
-                          .includes(:business_categories)
-                          .includes(addresses: [ :region, :kommun ])
-                          .joins(addresses: [ :region, :kommun ])
+render partial: 'searched_job_list' if request.xhr?
 
-@all_visible_companies = @all_companies.address_visible
-
-@all_visible_companies.each { | co | geocode_if_needed co  }
-
-@companies = @all_companies.page(params[:page]).per_page(items_per_page)
-
-render partial: 'companies_list' if request.xhr?
 
 ```
 #### Include this helper (concern) module at the top of the controller file:
