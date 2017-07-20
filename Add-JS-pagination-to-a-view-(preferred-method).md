@@ -8,7 +8,7 @@ The pagination uses the `will_paginate` and `ransack` gems, but also includes so
 
 This results in a much better user experience than just using "vanilla" `will_paginate` functionality.
 
-The pagination that is used in the companies index view is used as an example.
+The pagination that is used in the jobs search (jobs index) view is used as an example.
 
 Reference material for this includes:
 
