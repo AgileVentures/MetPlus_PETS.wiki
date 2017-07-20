@@ -104,8 +104,12 @@ https://github.com/bootstrap-ruby/will_paginate-bootstrap
 
 ### Step 2: Enable controller action to manage pagination requests
 
-This includes responding to pagination link invocations as well as selecting number of items to show on the page.  The related controller logic looks like this:
+This includes responding to pagination link invocations as well as selecting number of items to show on the page.  The related controller logic looks like this (jobs_controller#index):
 ```
+search_params, @items_count, items_per_page = process_pagination_params('searched_jobs')
+
+ ....
+
 action_params, @items_count, items_per_page = process_pagination_params('company')
 
 @search_params = Company.ransack(action_params)
