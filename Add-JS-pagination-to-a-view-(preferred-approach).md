@@ -21,7 +21,7 @@ Reference material for this includes:
 The example code used here can be seen at ```app/views/jobs/_search_job_list.html.haml```
 #### Add sort pagination helpers to the table header elements
 
-```will_paginate``` has built-in support for sorting by column -  make sure you leverage that.  For example:
+```ransack``` has built-in support for sorting by column -  make sure you leverage that, **even if you don't need to use ```ransack``` for it's DB search capability**.  For example:
 
 ```
 #searched-job-list
