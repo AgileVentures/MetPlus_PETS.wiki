@@ -58,6 +58,18 @@ $ bundle exec rake cucumber
 ```
 Discuss any errors with the team.
 
+-**NOTE REGARDING FIREFOX FOR CUCUMBER TESTS**: You will need firefox version 46.x or below for cucumber tests to run successfully.   
+-- Download FF46.0.1 and extract the compressed firefox to a directory of your choice.  Download for:  
+ -    - [Linux](https://ftp.mozilla.org/pub/firefox/releases/46.0.1/linux-x86_64/en-GB/)  
+ -    - [Mac](https://firefox.en.uptodown.com/mac/download/530283)  
+ -  
+ -- include an environment variable called `FIREFOX_BINARY_PATH` in your `.bashrc` file.  The environmental is the absolute path to the firefox executable:  
+ -  
+ -    `export FIREFOX_BINARY_PATH="/path/to/extracted/firefox"`  
+ -  
+ -- When you download FF, you may have to turn off auto-updates - that is, FF may be installed by default to automatically look for - and install - updates upon starting.  You can turn this off in FF preferences - select the option "Never check for updates (not recommended: security risk)".  Note also that you may have an issue with FF auto-updating its version when you start it - *before* you can turn off auto-update.  In this case, we have been able to defeat the auto-update by deleting or renaming the executable that performs the auto-update.  If you have this problem, contact the team and we will sort it out.  
+
+
 **NOTE REGARDING TESTING JAVASCRIPT**: You will need to install chromedriver so that cucumber tests that use javascript can run successfully. 
 - See https://sites.google.com/a/chromium.org/chromedriver/downloads
 
