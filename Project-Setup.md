@@ -60,8 +60,8 @@ Discuss any errors with the team.
 
 -**NOTE REGARDING FIREFOX FOR CUCUMBER TESTS**: You will need firefox version 46.x or below for cucumber tests to run successfully.   
 -- Download FF46.0.1 and extract the compressed firefox to a directory of your choice.  Download for:  
-- [Linux](https://ftp.mozilla.org/pub/firefox/releases/46.0.1/linux-x86_64/en-GB/)
-- [Mac](https://firefox.en.uptodown.com/mac/download/530283)
+[Linux](https://ftp.mozilla.org/pub/firefox/releases/46.0.1/linux-x86_64/en-GB/)
+[Mac](https://firefox.en.uptodown.com/mac/download/530283)
 -  
 -- include an environment variable called `FIREFOX_BINARY_PATH` in your `.bashrc` file.  The environmental is the absolute path to the firefox executable:  
  -  
