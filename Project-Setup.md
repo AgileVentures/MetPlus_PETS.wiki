@@ -58,7 +58,7 @@ $ bundle exec rake cucumber
 ```
 Discuss any errors with the team.
 
-****NOTE REGARDING TESTING JAVASCRIPT**: **You will need to install chromedriver so that cucumber tests that use the selenium driver can run successfully. 
+**NOTE REGARDING TESTING JAVASCRIPT**: **You will need to install chromedriver so that cucumber tests that use the selenium driver can run successfully. 
 - See https://sites.google.com/a/chromium.org/chromedriver/downloads
 
 - Working in a Cloud9 environment
