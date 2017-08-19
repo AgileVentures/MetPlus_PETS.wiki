@@ -97,7 +97,8 @@ Mechanics (all in **personal repo** on Github):
 4. Confirm “head fork: is set to **username/MetPlus_PETS**
 5. Set “compare: “ to your feature branch name (e.g. *forgot-password-#78*)
 6. Review the file changes that are shown and confirm that all is OK.
-7. Set the title of the pull request -
+7. Provide a short but informative title.
+8. Note the Waffle issue in the "description" section -
 
     If this PR closes a waffle issue:
 
@@ -109,9 +110,9 @@ Mechanics (all in **personal repo** on Github):
 
     where "nn" is the issue number in Waffle.
 
-    This should cause github to automatically move the Waffle issue to the 'Done' column, once the PR is merged into the **project repo** (if closing an issue), or associate the PR with a waffle issue (if *not* closing the issue). (The "Closes" and "Connects to" portions of the title are critical and should be written verbatim)
+    This will cause github to automatically move the Waffle issue to the 'Need Review' column once the PR is created, and move the issue to the 'Done' column once the PR is merged into the **project repo** (if closing an issue), or associate the PR with a waffle issue (if *not* closing the issue). (The "Closes" and "Connects to" portions above are critical and should be written verbatim)
 
-8. Click “Create Pull Request”
+9. Click “Create Pull Request”
 
 This last step will kick off a CI (continuous integration) process that will configure a test environment, load your changes, run all code tests (rspec, cucumber) and perform other checks configured within the CI tool (this project is using Semaphore).  If any problems arise you will see those at the end of the CI run and will need to address those before the Pull Request can be merged into the **project repo**.
 
