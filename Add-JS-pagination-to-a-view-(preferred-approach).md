@@ -54,7 +54,7 @@ The example code used here can be seen at ```app/views/jobs/_search_job_list.htm
 Note that the last hash argument to sort_link is explained [here](https://github.com/activerecord-hackery/ransack/issues/124).
 
 #### Embed the table in a div with an ID
-In the code snippet above the table is contained in a div with ID == #searched-job-list.
+In the above code snippet, the table is contained in a div with ID == #searched-job-list.
 
 We will use that ID later, in a javascript callback function, in order to replace the div with a new pagination page.
 
@@ -92,7 +92,7 @@ The footer looks like this:
 In the code above, we are:
 
 1. Using a renderer provided by the ```will_paginate-bootstrap``` gem,
-2. Specifying ```link_options``` that will result is an XHR request being sent to the controller (read about the ```remote: true``` option for Rails links in the reference cited above), and,
+2. Specifying ```link_options``` that will result is an XHR request being sent to the controller (read about the ```remote: true``` option for Rails links in the reference cited above) and,
 3. Specifying a class (here, ```searched_jobs_pagination```) that will be applied to all of the pagination links (we'll use that later).  This class should be unique to this particular paginated table on this page (that is, if another paginated table is present on this page also then that table should have _another_ class specified here), and,
 4. Adding a `select` tag that allows the user to select how many items to show on a pagination page.
 
