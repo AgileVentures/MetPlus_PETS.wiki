@@ -129,7 +129,7 @@ include PaginationUtility
 
 #### Call `process_pagination_params`
 
-The first line above uses a shared helper method (actually, a controller concern) to process the action `params` hash and set the 3 variables shown.  The `search_params` var is used for searching (via the Ransack gem).  The `@items_count` is the selected number of items per page (this could be an integer are "All"), and the actual number of items per page (which is always an integer) to be used setting up the pagination call.
+The first line above uses a shared helper method (actually, a controller concern) to process the action `params` hash and set the 3 variables shown.  The `search_params` var is used for searching (via the Ransack gem).  The `@items_count` is the selected number of items per page (this could be an integer or "All"), and the actual number of items per page (which is always an integer) to be used setting up the pagination call.
 
 
 #### Enable controller action to respond to XHR request
