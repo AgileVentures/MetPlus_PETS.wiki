@@ -119,7 +119,7 @@ search_params, @items_count, items_per_page = process_pagination_params('searche
 
 render partial: 'searched_job_list' if request.xhr?
 ```
-Note that in the above code we are using a restuctured version of the query parameters in the variable ```q_params```.  Without the need for that special processing (generally not needed for other applications) we would just have used the variable ```search_params``` in a single call to ```Job.ransack```.
+Note that in the above code we are using a restructured version of the query parameters in the variable ```q_params```.  Without the need for that special processing (generally not needed for other applications) we would just have used the variable ```search_params``` in a single call to ```Job.ransack```.
 
 #### Include this helper (concern) module at the top of the controller file:
 
