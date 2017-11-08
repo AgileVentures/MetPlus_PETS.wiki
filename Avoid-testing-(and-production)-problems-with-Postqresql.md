@@ -20,6 +20,8 @@ has_many :questions, through: :job_questions, dependent: :destroy
 ```
 In effect, we're telling Rails to delete the `through` record when the job is destroyed.
 
+**NOTE**: When destroying the owning object, be sure to use the `destroy` method rather than the `delete` method.  The former allows callbacks to execute, and the `dependent: :destroy` action uses a callback to destroy the associated join table record.
+
 ### Do not assume any specific ordering when fetching unordered collections.
 
 sqlite3 seems to provide unordered records in a specific order (ascending ID) every time, whereas postgresql does not (Rails does not guarantee any specific order when fetching unordered collections of records).
