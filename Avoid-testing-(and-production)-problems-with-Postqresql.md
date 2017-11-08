@@ -1,35 +1,24 @@
 This is an overview of "lessons learned" when we converted our dev and test DB from sqlite3 to postgresql (April, 2017).  These provide lessons in how to avoid certain problems when testing against postgresql.  These problems arose, generally, from the fact that sqlite3 - not being a robust DB - lets us get away with sloppy testing practices that postgresql does not. 
 
-### Do not index foreign keys (for `belongs_to` association) if the other side of the association uses `dependent: destroy`
+### User `dependent: :destroy` correctly with `through:` associations
 
-For example:
+For these types of associations, make sure the `dependent: :destroy1 option is specified on the `through:` association, _not_ the association between the owner model and the join table.
 
-```
-class JobSeeker < ActiveRecord::Base
-  has_many :resumes, dependent: :destroy
-```
-```
-class Resume < ActiveRecord::Base
-  belongs_to :job_seeker
-```
+Example: This is from the `Job` model.  It has many job-related questions, and these are accessed via a join table representing the `JobQuestions` model.  Here, we want to delete associated records from the join table if the the owning job is destroyed.
 
-Assume the migration file that creates the `resumes` table contains this:
+Wrong:
 ```
-t.references :job_seeker, index: true, foreign_key: true
+has_many :job_questions, inverse_of: :job, dependent: :destroy
+has_many :questions, through: :job_questions
 ```
-This imposes a "foreign key constraint" on the resumes table - in effect, it will (or should) not allow a record to be deleted if the corresponding record for the foreign key exists (in other words, a resume record cannot be deleted if the owning job seeker record still exists).
+Although this might appear logical, since we want to delete a join table record and thus specifying the `dependent: :destroy` option on that association would seem to make sense, it is not correct.
 
-However, the `dependent:destroy` modifier for JobSeeker will result in an attempt to destroy the corresponding resume records when an attempt to destroy the JobSeeker record occurs.
-
-_This will succeed in sqlite3, but will (correctly) fail in postgresql._ 
-
-This was the source of some problems with postgresql in production.
-
-**NOTE**: For testing purposes you may want to destroy a parent object _without_ also destroying an associated (owned) object (of course this is rare and may indicate an unneeded test - but for the sake of argument lets assume this).  In this case, use `delete` instead of `destroy` on the parent object, that is:
-
+Correct:
 ```
-job_seeker.delete # use 'delete' to prevent destroying associated objects
+has_many :job_questions, inverse_of: :job
+has_many :questions, through: :job_questions, dependent: :destroy
 ```
+In effect, we're telling Rails to delete the `through` record when the job is destroyed.
 
 ### Do not assume any specific ordering when fetching unordered collections.
 
