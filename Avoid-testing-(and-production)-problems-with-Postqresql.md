@@ -2,7 +2,7 @@ This is an overview of "lessons learned" when we converted our dev and test DB f
 
 ### User `dependent: :destroy` correctly with `through:` associations
 
-For these types of associations, make sure the `dependent: :destroy1 option is specified on the `through:` association, _not_ the association between the owner model and the join table.
+For these types of associations, make sure the `dependent: :destroy` option is specified on the `through:` association, _not_ the association between the owner model and the join table.
 
 Example: This is from the `Job` model.  It has many job-related questions, and these are accessed via a join table representing the `JobQuestions` model.  Here, we want to delete associated records from the join table if the the owning job is destroyed.
 
