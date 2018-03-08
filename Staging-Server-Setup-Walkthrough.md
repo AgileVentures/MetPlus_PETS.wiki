@@ -112,8 +112,39 @@ Airbrake::Error: :project_id is required
 ```
 To be continued ...
 
+```
+[tansaku@Samuels-MBP:~/Documents/Github/AgileVentures/MetPlus_PETS (master)]$ 
+→ ssh dokku@agileventures.eastus.cloudapp.azure.com config:set metplus-pets-staging AIRBRAKE_PROJECT_ID=128385
+-----> Setting config vars
+       AIRBRAKE_PROJECT_ID: 128385
 
+[tansaku@Samuels-MBP:~/Documents/Github/AgileVentures/MetPlus_PETS (master)]$ 
+→ ssh dokku@agileventures.eastus.cloudapp.azure.com config:set metplus-pets-staging AIRBRAKE_API_KEY=1e93528e8f7e815eca75402a16c695cd
+-----> Setting config vars
+       AIRBRAKE_API_KEY: 1e93528e8f7e815eca75402a16c695cd
+-----> Restarting app metplus-pets-staging
+App metplus-pets-staging has not been deployed
+```
 
+that brings us on to this error
+
+```
+       rake aborted!
+       PG::ConnectionBad: could not connect to server: No such file or directory
+        Is the server running locally and accepting
+        connections on Unix domain socket "/var/run/postgresql/.s.PGSQL.5432"?
+```
+
+so we need to set up a database for this to run against
+
+```
+[tansaku@Samuels-MBP:~/Documents/Github/AgileVentures/MetPlus_PETS (master)]$ 
+→ ssh dokku@agileventures.eastus.cloudapp.azure.com postgres:create metplus-pets-staging
+       Waiting for container to be ready
+       Creating container database
+       Securing connection to database
+=====> Postgres container created: metplus-pets-staging
+```
 
 
 
