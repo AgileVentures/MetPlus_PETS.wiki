@@ -43,4 +43,4 @@ Welcome to the MetPlus_PETS wiki!
     1. [MVP Features](https://docs.google.com/spreadsheets/d/1dusbJIViPutWYksudwO4c0q-lBY5084eQ0CKsAruiTw/edit#gid=0)
 
 11. DevOps
-  1. [Staging-Server-Setup-Walkthrough](Staging-Server-Setup-Walkthrough)
+    1. [Staging-Server-Setup-Walkthrough](Staging-Server-Setup-Walkthrough)
