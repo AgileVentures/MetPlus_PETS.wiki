@@ -158,6 +158,7 @@ and set up the domain:
 dokku domains:set metplus-pets-staging staging.petsworkforce.com
 ```
 
+Then if you want https you can use https://github.com/dokku/dokku-letsencrypt without having to make any changes to the app
 
 
 
