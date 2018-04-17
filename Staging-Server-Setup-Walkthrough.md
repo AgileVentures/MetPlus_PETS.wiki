@@ -146,7 +146,17 @@ so we need to set up a database for this to run against
 =====> Postgres container created: metplus-pets-staging
 ```
 
+and link it up:
 
+```
+dokku postgres:link metplus-pets-staging metplus-pets-staging
+```
+
+and set up the domain:
+
+```
+dokku domains:set metplus-pets-staging staging.petsworkforce.com
+```
 
 
 
