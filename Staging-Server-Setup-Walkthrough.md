@@ -276,3 +276,9 @@ App metplus-cruncher-staging has not been deployed
 ```
 
 Need to follow https://github.com/AgileVentures/MetPlus_resumeCruncher#installation
+
+Adding required environment variables:
+±  |master → origin ?:3 ✗| → 
+ssh dokku@agileventures.eastus.cloudapp.azure.com config:set metplus-pets-cruncher-staging APP_PASSWORD='some interesting password' APP_USERNAME='some interesting username'
+
+These 2 variables need to match the ones set on the application itself
