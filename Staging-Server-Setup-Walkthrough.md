@@ -275,10 +275,22 @@ Adding mongo:
 App metplus-cruncher-staging has not been deployed
 ```
 
+For the time being we need to make sure that the mongo url is available on MONGOLAB_URI:
+
+```
+ssh dokku@agileventures.eastus.cloudapp.azure.com config:set metplus-cruncher-staging MONGOLAB_URI=<existing-uri>
+```
+Maybe we shouldn't have to but this last time we needed to specify the gradle buildpack explicitly (although `sudo service docker restart` might have been the fix)
+
+```
+ssh dokku@agileventures.eastus.cloudapp.azure.com config:set metplus-cruncher-staging BUILDPACK_URL=https://github.com/heroku/heroku-buildpack-gradle.git
+```
+
 Need to follow https://github.com/AgileVentures/MetPlus_resumeCruncher#installation
 
 Adding required environment variables:
-±  |master → origin ?:3 ✗| → 
-ssh dokku@agileventures.eastus.cloudapp.azure.com config:set metplus-pets-cruncher-staging APP_PASSWORD='some interesting password' APP_USERNAME='some interesting username'
+```
+ssh dokku@agileventures.eastus.cloudapp.azure.com config:set metplus-cruncher-staging APP_PASSWORD='some interesting password' APP_USERNAME='some interesting username'
+```
 
 These 2 variables need to match the ones set on the application itself
