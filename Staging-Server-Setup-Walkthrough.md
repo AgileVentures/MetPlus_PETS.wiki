@@ -280,7 +280,7 @@ For the time being we need to make sure that the mongo url is available on MONGO
 ```
 ssh dokku@agileventures.eastus.cloudapp.azure.com config:set metplus-cruncher-staging MONGOLAB_URI=<existing-uri>
 ```
-Maybe we shouldn't have to but this last time we needed to specify the gradle buildpack explicitly (although `sudo service docker restart` might have been the fix)
+Maybe we shouldn't have to but this last time we needed to specify the gradle buildpack explicitly (although `sudo service docker restart` might have been the fix, but note this suspends all apps on dokku)
 
 ```
 ssh dokku@agileventures.eastus.cloudapp.azure.com config:set metplus-cruncher-staging BUILDPACK_URL=https://github.com/heroku/heroku-buildpack-gradle.git
@@ -293,4 +293,29 @@ Adding required environment variables:
 ssh dokku@agileventures.eastus.cloudapp.azure.com config:set metplus-cruncher-staging APP_PASSWORD='some interesting password' APP_USERNAME='some interesting username'
 ```
 
-These 2 variables need to match the ones set on the application itself
+nice way to generate a password 
+```
+openssl rand -base64 32
+```
+
+These 2 variables need to match the ones set on the application itself where they are called CRUNCHER_SERVICE_USERNAME and CRUNCHER_SERVICE_PASSWORD.
+
+We also need to set a domain for the new cruncher:
+
+```
+ssh dokku@agileventures.eastus.cloudapp.azure.com domains:add metplus-cruncher-staging cruncher-staging.metplus.agileventures.org
+```
+
+and point the main system to the cruncher:
+
+```
+ssh dokku@agileventures.eastus.cloudapp.azure.com config:set metplus-pets-staging CRUNCHER_SERVICE_URL=http://cruncher-staging.metplus.agileventures.org/api/v2/
+```
+
+
+
+Then we run into getting some seed data on the staging server, which we are blocked from doing since we are running in production mode:
+
+```
+ssh -t dokku@agileventures.eastus.cloudapp.azure.com run metplus-pets-staging rake db:seed
+```
