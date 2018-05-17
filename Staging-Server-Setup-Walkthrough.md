@@ -319,3 +319,15 @@ Then we run into getting some seed data on the staging server, which we are bloc
 ```
 ssh -t dokku@agileventures.eastus.cloudapp.azure.com run metplus-pets-staging rake db:seed
 ```
+
+Set the RAILS_ENV to staging:
+
+```
+ssh dokku@agileventures.eastus.cloudapp.azure.com config:set metplus-pets-staging RAILS_ENV=staging
+```
+
+and an additional environment variable just in case ...
+
+```
+ssh dokku@agileventures.eastus.cloudapp.azure.com config:set metplus-pets-staging HEROKU_ENV=STAGING
+```
