@@ -331,3 +331,79 @@ and an additional environment variable just in case ...
 ```
 ssh dokku@agileventures.eastus.cloudapp.azure.com config:set metplus-pets-staging HEROKU_ENV=STAGING
 ```
+
+Then we need to set the URL correctly on the main system and ensure we have https certs set up on the cruncher:
+
+```
+[tansaku@Samuels-MBP:~/Documents/Github/AgileVentures/MetPlus_PETS (development)]$ 
+→ ssh dokku@agileventures.eastus.cloudapp.azure.com config:set metplus-pets-staging CRUNCHER_SERVICE_URL=https://cruncher-staging.metplus.agileventures.org/api/v2/
+```
+
+```
+[tansaku@Samuels-MBP:~/Documents/Github/AgileVentures/MetPlus_PETS (development)]$ 
+→ ssh  dokku@agileventures.eastus.cloudapp.azure.com domains:report metplus-cruncher-staging
+=====> metplus-cruncher-staging domains information
+       Domains app enabled: true                     
+       Domains app vhosts:  cruncher-staging.metplus.agileventures.org 
+       Domains global enabled: false                    
+       Domains global vhosts:                          
+[tansaku@Samuels-MBP:~/Documents/Github/AgileVentures/MetPlus_PETS (development)]$ 
+→ ssh  dokku@agileventures.eastus.cloudapp.azure.com letsencrypt:cleanup metplus-cruncher-staging
+ !     Cannot resolve the 'current' certificate directory!
+[tansaku@Samuels-MBP:~/Documents/Github/AgileVentures/MetPlus_PETS (development)]$ 
+→ ssh  dokku@agileventures.eastus.cloudapp.azure.com letsencrypt metplus-cruncher-staging
+=====> Let's Encrypt metplus-cruncher-staging
+ !     ERROR: Cannot request a certificate without an e-mail address!
+ !       please provide your e-mail address using
+ !       dokku config:set --no-restart metplus-cruncher-staging DOKKU_LETSENCRYPT_EMAIL=<e-mail>
+[tansaku@Samuels-MBP:~/Documents/Github/AgileVentures/MetPlus_PETS (development)]$ 
+→ ssh  dokku@agileventures.eastus.cloudapp.azure.com config:set --no-restart metplus-cruncher-staging DOKKU_LETSENCRYPT_EMAIL=sam@agileventures.org
+-----> Setting config vars
+       DOKKU_LETSENCRYPT_EMAIL: sam@agileventures.org
+[tansaku@Samuels-MBP:~/Documents/Github/AgileVentures/MetPlus_PETS (development)]$ 
+→ ssh  dokku@agileventures.eastus.cloudapp.azure.com letsencrypt metplus-cruncher-staging
+=====> Let's Encrypt metplus-cruncher-staging
+-----> Updating letsencrypt docker image...
+latest: Pulling from dokkupaas/letsencrypt-simp_le
+Digest: sha256:95681f7cd659f23f451738121df9efe42ffc919e93a969781c40e936258fea72
+Status: Image is up to date for dokkupaas/letsencrypt-simp_le:latest
+       done updating
+-----> Enabling ACME proxy for metplus-cruncher-staging...
+-----> Getting letsencrypt certificate for metplus-cruncher-staging...
+        - Domain 'cruncher-staging.metplus.agileventures.org'
+darkhttpd/1.12, copyright (c) 2003-2016 Emil Mikulic.
+listening on: http://0.0.0.0:80/
+2018-05-17 15:08:27,949:INFO:__main__:1211: Generating new account key
+2018-05-17 15:08:32,929:INFO:__main__:1305: cruncher-staging.metplus.agileventures.org was successfully self-verified
+2018-05-17 15:08:33,040:INFO:__main__:1313: Generating new certificate private key
+2018-05-17 15:08:34,866:INFO:__main__:391: Saving account_key.json
+2018-05-17 15:08:34,866:INFO:__main__:391: Saving fullchain.pem
+2018-05-17 15:08:34,867:INFO:__main__:391: Saving chain.pem
+2018-05-17 15:08:34,867:INFO:__main__:391: Saving cert.pem
+2018-05-17 15:08:34,867:INFO:__main__:391: Saving key.pem
+-----> Certificate retrieved successfully.
+-----> Installing let's encrypt certificates
+-----> Unsetting metplus-cruncher-staging
+-----> Unsetting DOKKU_NGINX_PORT
+-----> Setting config vars
+       DOKKU_PROXY_PORT_MAP: http:80:5000
+-----> Setting config vars
+       DOKKU_PROXY_PORT_MAP: http:80:5000 https:443:5000
+-----> Setting config vars
+       DOKKU_NGINX_PORT: 80
+-----> Setting config vars
+       DOKKU_NGINX_SSL_PORT: 443
+-----> Configuring cruncher-staging.metplus.agileventures.org...(using built-in template)
+-----> Creating https nginx.conf
+-----> Running nginx-pre-reload
+       Reloading nginx
+-----> Configuring cruncher-staging.metplus.agileventures.org...(using built-in template)
+-----> Creating https nginx.conf
+-----> Running nginx-pre-reload
+       Reloading nginx
+-----> Disabling ACME proxy for metplus-cruncher-staging...
+       done
+[tansaku@Samuels-MBP:~/Documents/Github/AgileVentures/MetPlus_PETS (development)]$ 
+→ ssh  dokku@agileventures.eastus.cloudapp.azure.com letsencrypt:auto-renew metplus-cruncher-staging
+       metplus-cruncher-staging still has 59d, 22h, 59m, 27s days left before renewal
+```
