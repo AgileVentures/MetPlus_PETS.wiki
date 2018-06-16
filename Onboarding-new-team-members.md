@@ -96,6 +96,7 @@ The agency owner (Chet) has approached Agile Ventures and requested help in buil
 | Role | Email | Password |
 | --- | --- | --- |
 | Agency Admin | pets_admin@metplus.org | qwerty123
+| Agency Admin Staging | pets_staging_admin.metplus.org | qwerty123
 | Job Developer | jane@metplus.org | qwerty123
 | Case Manager | kevin@metplus.org | qwerty123
 | Job Developer and Case Manager | chet@metplus.org | qwerty123
