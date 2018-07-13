@@ -286,6 +286,8 @@ Maybe we shouldn't have to but this last time we needed to specify the gradle bu
 ssh dokku@agileventures.eastus.cloudapp.azure.com config:set metplus-cruncher-staging BUILDPACK_URL=https://github.com/heroku/heroku-buildpack-gradle.git
 ```
 
+Note: it may be necessary to use the previous version of the buildpack: https://github.com/heroku/heroku-buildpack-gradle#previous-version
+
 Need to follow https://github.com/AgileVentures/MetPlus_resumeCruncher#installation
 
 Adding required environment variables:
