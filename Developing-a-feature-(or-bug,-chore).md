@@ -118,3 +118,16 @@ This last step will kick off a CI (continuous integration) process that will con
 
 ## Step 9: Confirm Waffle Status
 Move the issue to the ‘Need Review’ column.
+
+## Summary of Waffle Board Columns:
+
+* **Backlog** Container with all the stories that are not really ready or that are not prioritized
+
+* **Sprint Creation** Place where prioritized stories are, but are not 100% ready  to start working, does not have enough context on them or are waiting for pointing
+
+* **Ready** Stories that are ready to be picked up. Also this is the entry point for the PR's that are not associated with a story
+
+* **In Progress** When you start a story you should move the story to that column
+
+* **Needs Review** Is a story with a PR that is waiting for a review to be merged. Also if you create a PR and use `closes AgileVentures/MetPlus_tracker#issue-number` then the story will move to this column
+Done: PR as been merge (automatically move to this column if the story is linked with the PR) or story was closed due to some other reasons
