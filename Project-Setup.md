@@ -43,8 +43,9 @@ config/application.yml
 ```
 That file will not be present in the environment because it is not maintained in git and thus is not pulled down from github.  Contact one of the project members to get the contents of that file (for example via private message in Slack).
 
-### Step 4: Update the database
+### Step 4: Create and update the database
 ``` shell
+$ bundle exec rake db:create
 $ bundle exec rake db:migrate
 $ bundle exec rake db:seed
 ```
