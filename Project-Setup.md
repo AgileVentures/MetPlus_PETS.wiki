@@ -5,6 +5,7 @@
 - Git
 - Ruby v2.3.3
 - Rails 4.2.3
+- Docker compose (Optional)
 
 ### Step 1: Fork the repository
 
@@ -71,6 +72,25 @@ Discuss any errors with the team.
 ```shell
 $ bundle exec rails s
 ```
+
+#### Step 6.1. Start local cruncher
+
+To enable easier development if you need to interact with the cruncher or want to run cucumber tests locally, a docker compose cruncher can be found in `/cruncher` folder
+
+```shell
+$ docker-compose -f cruncher/docker-compose.yml up -d
+```
+
+The prior command will start 2 containers in the background one with the cruncher and another with a mongo db.
+The cruncher will be listenning at `http://localhost:8081/` and the mongo db at port `27018`. To use it in the application add the following to `config/application.yml`
+
+```yaml
+CRUNCHER_SERVICE_URL: 'http://localhost:8080/api/v99999'
+CRUNCHER_SERVICE_USERNAME: 'cruncher_user'
+CRUNCHER_SERVICE_PASSWORD: 'cruncher_password'
+```
+
+`v99999` is the testing version of the api, change it to `v2` for the real API
 
 ### Step 7.  Start the DelayedJob process
 
