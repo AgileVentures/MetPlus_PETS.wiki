@@ -45,12 +45,29 @@ config/application.yml
 That file will not be present in the environment because it is not maintained in git and thus is not pulled down from github.  Contact one of the project members to get the contents of that file (for example via private message in Slack).
 
 ### Step 4: Create and update the database
+You should execute the following command to create the Development database:
+```shell
+$ createdb metplus_pets_development
+```
+
+You should execute the following command to create the Test database:
+```shell
+$ createdb metplus_pets_test
+```
+
+Run the database migration scripts
 ``` shell
 $ bundle exec rake db:create
 $ bundle exec rake db:migrate
 $ bundle exec rake db:seed
 ```
 See "Note" below regarding subsequent updates to the database.
+
+For the Test environment the migrations scripts need to be run as well:
+```shell
+$ bundle exec rake db:create RAILS_ENV=test
+$ bundle exec rake db:migrate RAILS_ENV=test
+```
 
 ### Step 5: Run the tests
 
