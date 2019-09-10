@@ -14,7 +14,8 @@ General items to be aware of:
     In the demo descriptions below, the terms **default browser** and **non-default browser** will be used to differentiate between the two.  (the **default browser** is the browser that opens a link that you click on in email).  If the demo description does not refer to two such browsers, then you only use one browser for that demo.
 
 6. If you run these demos in your local environment, in addition to the rails server you will also need to run a process that handles delayed emails (sending emails is delayed by approximately 10 seconds in order not to have the PETS user wait during email processing).  In a separate console window, run:
-   ```
+
+```
 bundle exec rake jobs:work
 ```
 If you are using a "cloud" environment (e.g. Heroku) you will not have to do this.
